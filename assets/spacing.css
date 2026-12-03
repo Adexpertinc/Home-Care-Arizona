@@ -1,0 +1,76 @@
+/* Site-wide spacing system on a 4/8px scale (UI UX Pro Max spacing-scale rule).
+   Design only: no text, colors or font sizes change. Loaded on every page after the site stylesheet. */
+:root{--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:20px;--sp-6:24px;--sp-8:32px;--sp-10:40px;--sp-12:48px;--sp-16:64px;--sp-24:96px}
+
+/* ---------- Sections: one vertical rhythm ---------- */
+.band{padding-top:clamp(var(--sp-16),8vw,var(--sp-24));padding-bottom:clamp(var(--sp-16),8vw,var(--sp-24))}
+.cta{padding-top:clamp(var(--sp-16),8vw,var(--sp-24));padding-bottom:clamp(var(--sp-16),8vw,var(--sp-24))}
+.trust{padding-top:var(--sp-5);padding-bottom:var(--sp-5)}
+.sec-head{margin-bottom:var(--sp-10)}
+.sec-head>:last-child{margin-bottom:0}
+
+/* ---------- Headings: more space above than below ---------- */
+.eyebrow{margin:0 0 var(--sp-3)}
+main h1{margin-bottom:var(--sp-5)}
+main h2{margin-bottom:var(--sp-4)}
+main h3{margin-bottom:var(--sp-3)}
+.rich h2{margin-top:var(--sp-12)}
+.rich h3{margin-top:var(--sp-8)}
+.rich>:first-child,.rich h2:first-child{margin-top:0}
+.sec-intro{margin-top:0}
+
+/* ---------- Body text and lists ---------- */
+main p{margin-bottom:var(--sp-4)}
+main p:last-child{margin-bottom:0}
+.rich li{margin:var(--sp-2) 0}
+.rich ul,.rich ol{margin-bottom:var(--sp-6)}
+.btns{margin-top:var(--sp-6);gap:var(--sp-3)}
+
+/* ---------- Cards and panels: one inner padding ---------- */
+.card-body{padding:var(--sp-6)}
+.card h3,.step h3{margin-bottom:var(--sp-3)}
+.card p,.step p{margin-bottom:0}
+.card .more{margin-top:var(--sp-4)}
+.rev-grid blockquote{padding:var(--sp-6)}
+.rev{gap:var(--sp-3)}
+.rev-stars{margin-bottom:var(--sp-3)}
+.rev-by{margin-top:var(--sp-4)}
+
+/* rating card: number, stars and count no longer touch */
+.rating-card{padding:var(--sp-8)}
+.rc-num{margin:0 0 var(--sp-2)}
+.stars-pct{margin:0 0 var(--sp-3)}
+.rc-count{margin:0 0 var(--sp-5)}
+
+/* director card */
+.dir-name{margin:0 0 var(--sp-2)}
+.dir-role{margin:0}
+
+/* FAQ rows */
+.faq-list details{margin-bottom:var(--sp-3)}
+.faq-list summary{padding:var(--sp-5) var(--sp-6)}
+.faq-a{padding:0 var(--sp-6) var(--sp-5)}
+
+/* steps */
+.steps{gap:var(--sp-8)}
+.step-ico{margin-bottom:var(--sp-4)}
+
+/* footer */
+.ftr-h{margin-bottom:var(--sp-4)}
+.ftr-list li+li{margin-top:var(--sp-2)}
+
+@media (max-width:599px){
+  .sec-head{margin-bottom:var(--sp-8)}
+  .card-body{padding:var(--sp-5)}
+  .rev-grid blockquote{padding:var(--sp-5)}
+  .faq-list summary{padding:var(--sp-4) var(--sp-5)}
+  .faq-a{padding:0 var(--sp-5) var(--sp-4)}
+}
+
+/* related-link items (ct-item): title and text no longer touch */
+.ct-item h3{margin-bottom:var(--sp-2)}
+.ct-item p{margin:0}
+
+/* "why us" list items: title and text no longer touch */
+.why-grid h3{margin-bottom:var(--sp-2)}
+.why-grid{gap:var(--sp-6)}

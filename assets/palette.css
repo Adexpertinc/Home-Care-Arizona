@@ -1,0 +1,29 @@
+/* Site-wide palette: Primary Blue #2460A7, Deep Navy #0B2545, Teal Accent #0E7C72, Light Background #F3F7FB.
+   Replaces every off-palette color in the site stylesheet with the palette or a tint of it. Design only. */
+:root{
+  --color-primary:#2460A7;--color-dark:#0B2545;--color-accent:#0E7C72;--color-light:#F3F7FB;
+  --color-text:#0B2545;                                   /* body text: Deep Navy */
+  --color-muted:color-mix(in srgb,#0B2545 78%,white);     /* secondary text: soft Deep Navy */
+  --pal-soft:color-mix(in srgb,#0B2545 78%,white);
+  --pal-line:color-mix(in srgb,#0B2545 14%,white);        /* borders and dividers */
+}
+
+/* secondary text (was gray) */
+.sec-intro,.small,.note,.sub-mega small,.hero .lead,.card p,.step p,.why-grid p,.ct-item p,.rc-count,
+.faq-a,.area-plain,.info-line,.dir-role,.rev-by span{color:var(--pal-soft)}
+.hero-photo .lead,.hero-video .lead{color:color-mix(in srgb,#F3F7FB 92%,transparent)}
+
+/* light labels and icons on dark backgrounds (were light blue / mint) */
+.hero-photo .h1-pre,.cta .eyebrow,.ftr-contact .icon,.pfc .eyebrow,.pfc-points .icon,.pfc-art{color:#F3F7FB}
+
+/* borders, dividers and table stripes */
+.rich th,.rich td{border-bottom-color:var(--pal-line)}
+.table-sec th,.table-sec td{border-bottom-color:var(--pal-line)}
+.table-sec tbody tr:nth-child(2n){background:#F3F7FB}
+input,select,textarea{border-color:var(--pal-line)}
+.crf-tabs button,.chk,.pill span{border-color:var(--pal-line)}
+.stars-bg{color:var(--pal-line)}
+
+/* section labels in the exact Teal Accent (5.0:1 on white) */
+.eyebrow{color:#0E7C72}
+.hero-photo .h1-pre,.cta .eyebrow,.pfc .eyebrow{color:#F3F7FB}

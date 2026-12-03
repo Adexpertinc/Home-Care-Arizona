@@ -1,0 +1,109 @@
+/* Care request form. Heading on the left, form on the right, main brand blue.
+   One spacing scale (4/8px), filled fields with thin borders, one radius, one button style.
+   Design only: wording, fields, names and form-name unchanged. */
+
+.crf{--f-s1:4px;--f-s2:8px;--f-s3:12px;--f-s4:16px;--f-s5:20px;--f-s6:24px;--f-s7:32px;
+  --f-line:color-mix(in srgb,#0B2545 12%,white);--f-fill:#F3F7FB;--f-ease:cubic-bezier(.2,.7,.2,1)}
+
+/* ---------- Card ---------- */
+.crf-card{display:flex;flex-direction:column;max-width:1240px;background:#fff;border:1px solid var(--f-line);border-radius:20px;
+  box-shadow:0 18px 40px -24px rgba(11,37,69,.28);padding:var(--f-s6) var(--f-s7)}
+
+/* ---------- Tabs ---------- */
+.crf-tabs{order:-1;gap:var(--f-s3);margin:0 0 var(--f-s6)}
+.crf-tabs button{border:0;border-radius:999px;background:var(--f-fill);color:var(--color-dark);justify-content:center;min-height:48px;
+  padding:var(--f-s1) var(--f-s4);gap:var(--f-s3);font-weight:700;
+  transition:background-color .2s,color .2s,box-shadow .2s,transform .15s var(--f-ease)}
+.crf-tabs button:hover{background:color-mix(in srgb,var(--color-primary) 12%,white)}
+.crf-tabs button:active{transform:scale(.98)}
+.crf-tabs button[aria-selected=true],.crf-tabs button[aria-selected=true]:hover{background:var(--color-primary);color:#fff;box-shadow:0 8px 18px -10px var(--color-primary)}
+.crf-tabs button:focus-visible{outline:3px solid var(--color-primary);outline-offset:2px}
+.crf-tabs .ico{display:inline-grid!important;place-items:center;flex:none;width:32px!important;height:32px!important;border-radius:50%;background:#fff!important;box-shadow:0 1px 4px -1px rgba(11,37,69,.25)}
+.crf-tabs .ico svg,.crf-tabs .ico svg *{stroke:url(#crfIconGrad) var(--color-primary)!important;fill:none!important}
+.crf-tabs .ico svg{width:18px!important;height:18px!important;stroke-width:2.2}
+
+/* ---------- Heading ---------- */
+.crf-head{text-align:left;margin:0 0 var(--f-s6)}
+.crf-head .eyebrow{margin:0 0 var(--f-s2)}
+.crf-head h2{margin:0 0 var(--f-s2);line-height:1.15}
+.crf-head .sec-intro{margin:0;line-height:1.55}
+
+/* ---------- Labels and fields ---------- */
+.crf label,.crf legend{font-weight:700;color:var(--color-dark);font-size:15px;line-height:1.35}
+.crf .row2>label,.yn-select label{display:block}
+.crf input:not([type=checkbox]):not([type=radio]),.crf select,.crf textarea{display:block;width:100%;margin-top:var(--f-s2);
+  background:var(--f-fill);border:1px solid var(--f-line);color:var(--color-dark);font-size:16px;
+  transition:border-color .2s,background-color .2s,box-shadow .2s}
+.crf input:not([type=checkbox]):not([type=radio]),.crf select{height:42px;min-height:0;padding:0 var(--f-s4);border-radius:999px}
+.crf textarea{border-radius:14px;padding:var(--f-s3) var(--f-s4)}
+.crf input:not([type=checkbox]):not([type=radio]):hover,.crf select:hover,.crf textarea:hover{border-color:color-mix(in srgb,#0B2545 24%,white)}
+.crf input:not([type=checkbox]):not([type=radio]):focus,.crf select:focus,.crf textarea:focus{outline:none;background:#fff;border-color:var(--color-primary);
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--color-primary) 18%,white)}
+.crf select{appearance:none;-webkit-appearance:none;padding-right:40px;cursor:pointer;
+  background:var(--f-fill) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%230B2545' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center}
+.crf select:focus{background-color:#fff}
+.crf select:invalid{color:color-mix(in srgb,#0B2545 55%,white)}
+.crf select option{color:var(--color-dark)}
+
+/* ---------- Services ---------- */
+.crf-checks{margin:0;padding:0;border:0;min-width:0}
+.crf-checks legend{margin:0 0 var(--f-s3);padding:0}
+.chk-grid{display:flex;flex-wrap:wrap;gap:var(--f-s3) var(--f-s6)}
+.chk{display:inline-flex;align-items:center;gap:var(--f-s2);border:0!important;padding:0;min-height:24px;background:none!important;cursor:pointer}
+.crf .chk{font-weight:500}
+.chk input{width:18px;height:18px;margin:0;accent-color:var(--color-primary)}
+.chk:has(input:focus-visible){outline:3px solid var(--color-primary);outline-offset:3px;border-radius:6px}
+
+/* ---------- Yes / No ---------- */
+.crf-yn{margin:0;display:grid;gap:var(--f-s5) var(--f-s4)}
+.pill span{min-height:40px;font-weight:600}
+
+/* ---------- Send button ---------- */
+.crf-submit{display:flex;align-items:center;justify-content:center;width:auto;min-width:min(240px,100%);margin:0 auto;height:44px;min-height:0;
+  border-radius:999px;padding:0 var(--f-s7);background:var(--color-primary);color:#fff;font-weight:700;
+  box-shadow:0 10px 22px -12px var(--color-primary);transition:background-color .2s,transform .15s var(--f-ease),box-shadow .2s}
+.crf-submit:hover{background:var(--color-dark);color:#fff;transform:translateY(-1px)}
+.crf-submit:active{transform:translateY(0) scale(.98)}
+.crf .small{margin:var(--f-s4) 0 0;text-align:center;line-height:1.5}
+
+/* ---------- Desktop: heading left, form right ---------- */
+@media (min-width:1024px){
+  .crf-card{display:grid;grid-template-columns:minmax(220px,270px) 1fr;column-gap:0}
+  .crf-tabs{grid-column:1/-1;grid-row:1}
+  .crf-head{grid-column:1;grid-row:2;align-self:stretch;margin:0;padding:var(--f-s1) var(--f-s7) var(--f-s1) 0;border-right:1px solid var(--f-line)}
+  .crf-panel{grid-column:2;grid-row:2;padding-left:var(--f-s7);min-width:0}
+  .crf-panel form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--f-s6) var(--f-s4);align-items:end}
+  .crf-panel form>*{grid-column:1/-1}
+  .crf-panel form>.row2{display:contents}
+  .crf-panel form>.row2>*{grid-column:auto}
+  .crf-panel form>.hp{position:absolute}
+  .crf-panel form>.crf-yn{grid-column:1/4;grid-template-columns:1fr 1fr;align-items:end}
+  .crf-panel form>.crf-submit{grid-column:4;width:100%;min-width:0;margin:0}
+  .crf .small{grid-column:1/-1;margin:calc(var(--f-s2) * -1) 0 0;text-align:right}
+}
+@media (min-width:900px) and (max-width:1023px){
+  .crf-panel form{display:grid;grid-template-columns:1fr 1fr;gap:var(--f-s5) var(--f-s4)}
+  .crf-panel form>*{grid-column:1/-1}
+  .crf-panel form>.row2{display:contents}
+  .crf-panel form>.row2>*{grid-column:auto}
+  .crf-panel form>.hp{position:absolute}
+  .crf-yn{grid-template-columns:1fr 1fr}
+  .crf-submit{width:100%}
+}
+
+/* ---------- Phones ---------- */
+@media (max-width:899px){
+  .crf-card{padding:var(--f-s5) var(--f-s4)}
+  .crf-tabs{grid-template-columns:1fr 1fr;gap:var(--f-s2);margin-bottom:var(--f-s5)}
+  .crf-tabs button{min-height:48px;padding:var(--f-s1) var(--f-s3);gap:var(--f-s2);justify-content:flex-start;text-align:left;line-height:1.2;border-radius:16px}
+  .crf-tabs .t-long{display:none}
+  .crf-tabs .t-short{display:inline}
+  .crf-head{margin-bottom:var(--f-s5)}
+  .crf-panel form>*+*{margin-top:var(--f-s5)}
+  .crf .row2{display:grid;grid-template-columns:1fr 1fr;gap:var(--f-s4) var(--f-s3);margin:0}
+  .crf .row2 label{min-width:0}
+  .crf input:not([type=checkbox]):not([type=radio]),.crf select{height:44px}
+  .chk-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--f-s3) var(--f-s4)}
+  .crf-submit{width:100%}
+}
+@media (prefers-reduced-motion:reduce){.crf-tabs button,.crf-submit{transition:none}.crf-submit:hover,.crf-tabs button:active,.crf-submit:active{transform:none}}

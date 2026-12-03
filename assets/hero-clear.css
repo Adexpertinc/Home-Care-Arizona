@@ -1,0 +1,39 @@
+/* Homepage hero only: light "Clear Trust" look from the client's mockup.
+   Video kept, text unchanged, brand colors and font sizes unchanged. */
+
+.hero-home.hero-video{background:linear-gradient(180deg,#fff 0%,var(--color-light) 100%)}
+.hero-home.hero-video::before,.hero-home .hero-in:before{display:none}
+.hero-home h1{color:var(--color-dark)}
+.hero-home .lead{color:#374151}
+.hero-home .hero-rating{color:var(--color-dark)}
+.hero-home .btns .btn{min-height:54px;box-shadow:0 8px 18px -10px rgba(11,37,69,.5)}
+.hero-home .btn-accent{background:#fff;color:var(--color-primary);box-shadow:inset 0 0 0 2px var(--color-primary)}
+.hero-home .btn-accent:hover{background:var(--color-primary);color:#fff}
+
+/* teal wave along the bottom, like the mockup */
+.hero-home .wave{height:60px;z-index:3}
+.hero-home .wave-fill{fill:var(--color-light)}
+.hero-home .wave-line{stroke:var(--color-accent);stroke-width:7;opacity:1}
+
+@media (min-width:900px){
+  .hero-home.hero-video{min-height:min(78vh,700px)}
+  /* video sits on the right and fades into white behind the text */
+  .hero-home .hero-pic{left:42%;right:0;width:auto}
+  .hero-home.hero-video::after{content:none}
+  /* fade the video itself into the background: no colored layer over it */
+  .hero-home .hero-pic{-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 26%);mask-image:linear-gradient(90deg,transparent 0%,#000 26%)}
+  .hero-home .hero-in{padding-top:56px;padding-bottom:120px}
+  .hero-home .hero-in>h1{max-width:12ch}
+  .hero-home .hero-in>.lead{max-width:40ch}
+  .hero-home .btns .btn{flex:0 0 auto;min-width:210px}
+}
+
+/* phones: text first, video below, wave under the video */
+@media (max-width:899px){
+  .hero-home.hero-video{display:flex;flex-direction:column}
+  .hero-home .hero-in{order:-1;margin-top:0;padding-top:28px;padding-bottom:24px}
+  .hero-home .hero-pic{order:0}
+  .hero-home .wave{position:relative;bottom:auto;order:1;margin-top:-30px;height:44px}
+  .hero-home .vid-toggle{top:auto;bottom:56px}
+}
+.hero-home .btns .btn-accent{box-shadow:inset 0 0 0 2px var(--color-primary),0 8px 18px -10px rgba(11,37,69,.35)}

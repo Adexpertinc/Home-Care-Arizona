@@ -1,0 +1,28 @@
+/* Compact care form (index-before-v5 only): no tall left column; slim heading row; everything else on full width. */
+@media (min-width:1024px){
+  .crf-card{display:flex;flex-direction:column;padding:24px 32px}
+  .crf-head{order:-2;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 20px;margin:0 0 16px;padding:0;border:0}
+  .crf-head .eyebrow{flex-basis:100%;margin:0 0 4px}
+  .crf-head h2{margin:0;font-size:30px;line-height:1.15;white-space:nowrap}
+  .crf-head .sec-intro{margin:0;max-width:none;font-size:17px}
+  .crf-tabs{order:-1;margin:0 0 20px}
+  .crf-tabs button{min-height:46px}
+  .crf-panel{padding:0}
+  .crf-panel form{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 16px}
+  .chk-grid{flex-wrap:nowrap;justify-content:space-between;gap:8px}
+  .chk{white-space:nowrap}
+  .crf-panel form>.crf-yn{grid-column:1/4;grid-template-columns:1fr 1fr}
+  .yn-select label{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .crf .small{margin-top:-4px}
+}
+@media (min-width:1024px){
+  .crf-card{padding:20px 28px}
+  .crf-head{align-items:center;gap:6px 16px;margin-bottom:14px}
+  .crf-head .eyebrow{flex-basis:auto;margin:0;order:0}
+  .crf-head .eyebrow::after{content:"";display:inline-block;width:1px;height:14px;margin-left:16px;vertical-align:middle;background:color-mix(in srgb,#0B2545 20%,white)}
+  .crf-head h2{font-size:28px}
+  .crf-tabs{margin-bottom:18px}
+  .crf-panel form{row-gap:14px}
+  .crf input:not([type=checkbox]):not([type=radio]),.crf select{height:40px;margin-top:6px}
+  .crf-checks legend{margin-bottom:8px}
+}

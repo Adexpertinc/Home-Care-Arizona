@@ -1,0 +1,42 @@
+/* Getting started: dark navy panel, progress bar, 3 numbered cards (layout from user reference) */
+main>.band.process{background:#fff!important;padding:72px 0!important}
+.process>.wrap{position:relative;border-radius:32px;overflow:hidden;padding:64px 56px 56px!important;
+  background:radial-gradient(60% 80% at 15% 0%,rgba(36,96,167,.45),transparent 60%),radial-gradient(50% 70% at 100% 100%,rgba(14,124,114,.35),transparent 60%),#0B2545;
+  display:grid;grid-template-columns:1fr;gap:0;max-width:calc(var(--max-width) - 40px)}
+.process>.wrap::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:22px 22px;pointer-events:none}
+.process .sec-head.center{position:relative;text-align:left!important;margin:0!important;max-width:none!important;display:grid;gap:12px 64px}
+.process .sec-head .eyebrow{color:#9FD8CF!important;justify-content:flex-start!important}
+.process .sec-head h2{color:#fff!important;font-size:clamp(34px,4vw,52px)!important;line-height:1.08!important;margin:0!important}
+.process .sec-head .sec-intro{color:#C9D6E6!important;font-size:20px!important;margin:0!important}
+/* progress bar built from the list itself */
+.process .steps{position:relative;display:grid!important;grid-template-columns:1fr;gap:20px!important;margin:44px 0 0!important;padding:0!important;list-style:none;counter-reset:none}
+.process .steps::before{display:none!important}
+.process .step{position:relative;text-align:left!important;background:rgba(255,255,255,.05)!important;border:1px solid rgba(255,255,255,.12)!important;
+  border-radius:24px!important;padding:28px 26px 30px!important;box-shadow:none!important;transition:background .25s,border-color .25s,transform .25s}
+.process .step:hover{background:rgba(255,255,255,.09)!important;border-color:rgba(159,216,207,.45)!important;transform:translateY(-4px)}
+.process .step .step-ico{width:60px!important;height:60px!important;border-radius:50%!important;margin:0 0 22px!important;display:flex;align-items:center;justify-content:center;position:relative}
+.process .step .step-ico svg{display:none}
+.process .step .step-n{position:static!important;font:800 22px/1 "Plus Jakarta Sans",sans-serif!important;color:#0B2545!important;background:none!important;border:0!important;width:auto!important;height:auto!important}
+.process .step:nth-child(1) .step-ico{background:#CDE3FA!important}
+.process .step:nth-child(2) .step-ico{background:#9FD8CF!important}
+.process .step:nth-child(3) .step-ico{background:#4FB3A5!important}
+.process .step h3{color:#fff!important;font-size:26px!important;margin:0 0 12px!important}
+.process .step p{color:#C9D6E6!important;font-size:18px!important;line-height:1.65!important;margin:0!important}
+.process .step::before{content:"";position:absolute;left:0;right:0;top:-24px;height:10px;border-radius:6px;display:none}
+@media (min-width:900px){
+  .process .sec-head.center{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end}
+  .process .sec-head .eyebrow{grid-column:1}
+  .process .sec-head h2{grid-column:1}
+  .process .sec-head .sec-intro{grid-column:2;grid-row:2}
+  .process .steps{grid-template-columns:repeat(3,1fr);gap:24px!important;margin-top:76px!important}
+  .process .step::before{display:block}
+  .process .step:nth-child(1)::before{background:#CDE3FA}
+  .process .step:nth-child(2)::before{background:#9FD8CF}
+  .process .step:nth-child(3)::before{background:#4FB3A5}
+  .process .step::before{top:-36px;transform-origin:left;animation:barGrow 1.2s ease-out both}
+  .process .step:nth-child(2)::before{animation-delay:.3s}.process .step:nth-child(3)::before{animation-delay:.6s}
+}
+@keyframes barGrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (max-width:640px){.process>.wrap{padding:40px 22px 28px!important;border-radius:24px;margin:0 12px}}
+@media (prefers-reduced-motion:reduce){.process .step::before{animation:none}}
+.process .step,.process .step h3,.process .step p{text-align:left!important}.process .step{display:block!important}.process .step .step-ico{margin:0 0 22px 0!important}

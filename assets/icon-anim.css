@@ -1,0 +1,26 @@
+/* ===== Icons with animated parts (not just floating) ===== */
+.svc-ico svg,.who-ico svg{animation:none!important}
+.svc-ico svg *,.who-ico svg *{transform-box:fill-box;transform-origin:center}
+@keyframes nodL{0%,100%{transform:translateY(0)}20%{transform:translateY(-2.5px) rotate(-8deg)}40%{transform:translateY(0)}}
+@keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.22)}24%{transform:scale(1)}36%{transform:scale(1.14)}48%{transform:scale(1)}}
+@keyframes draw{0%{stroke-dashoffset:40}60%,100%{stroke-dashoffset:0}}
+@keyframes hug{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.82)}}
+@keyframes twinkle{0%,100%{transform:scale(.6) rotate(0);opacity:.5}50%{transform:scale(1.2) rotate(90deg);opacity:1}}
+@keyframes slideL{0%,100%{transform:translateX(0)}50%{transform:translateX(3px)}}
+@keyframes leanR{0%,100%{transform:rotate(0)}50%{transform:rotate(8deg) translateX(1px)}}
+@keyframes spinP{0%,70%{transform:rotate(0)}100%{transform:rotate(180deg)}}
+:is(.card-link[href="/senior-home-care/"] .svc-ico,.who-card:has(a[href="/senior-home-care/"]) .who-ico) svg>:nth-child(1),:is(.card-link[href="/senior-home-care/"] .svc-ico,.who-card:has(a[href="/senior-home-care/"]) .who-ico) svg>:nth-child(4){animation:nodL 2.8s ease-in-out infinite}
+:is(.card-link[href="/senior-home-care/"] .svc-ico,.who-card:has(a[href="/senior-home-care/"]) .who-ico) svg>:nth-child(3),:is(.card-link[href="/senior-home-care/"] .svc-ico,.who-card:has(a[href="/senior-home-care/"]) .who-ico) svg>:nth-child(5){animation:nodL 2.8s ease-in-out infinite;animation-delay:1.1s}
+:is(.card-link[href="/dementia-home-care/"] .svc-ico,.who-card:has(a[href="/dementia-home-care/"]) .who-ico) svg>:nth-child(2){stroke-dasharray:40;animation:draw 3s ease-in-out infinite alternate}
+:is(.card-link[href="/respite-care/"] .svc-ico,.who-card:has(a[href="/respite-care/"]) .who-ico) svg>:last-child{animation:beat 1.8s ease-in-out infinite}
+:is(.card-link[href="/private-duty-home-care/"] .svc-ico,.who-card:has(a[href="/private-duty-home-care/"]) .who-ico) svg>:last-child{animation:beat 1.8s ease-in-out infinite}
+:is(.card-link[href="/companion-care/"] .svc-ico,.who-card:has(a[href="/companion-care/"]) .who-ico) svg>:nth-child(4){animation:beat 1.8s ease-in-out infinite}
+:is(.card-link[href="/companion-care/"] .svc-ico,.who-card:has(a[href="/companion-care/"]) .who-ico) svg>:nth-child(1){animation:leanR 3s ease-in-out infinite;transform-origin:50% 100%}
+:is(.card-link[href="/companion-care/"] .svc-ico,.who-card:has(a[href="/companion-care/"]) .who-ico) svg>:nth-child(2){animation:leanR 3s ease-in-out infinite reverse;transform-origin:50% 100%}
+:is(.card-link[href="/personal-care/"] .svc-ico,.who-card:has(a[href="/personal-care/"]) .who-ico) svg>:nth-child(3){animation:hug 2.4s ease-in-out infinite}
+:is(.card-link[href="/personal-care/"] .svc-ico,.who-card:has(a[href="/personal-care/"]) .who-ico) svg>:nth-child(1){animation:nodL 2.4s ease-in-out infinite}
+:is(.card-link[href="/homemaker-services/"] .svc-ico,.who-card:has(a[href="/homemaker-services/"]) .who-ico) svg>:nth-child(3){animation:twinkle 1.8s ease-in-out infinite}
+:is(.card-link[href="/post-surgery-home-care/"] .svc-ico,.who-card:has(a[href="/post-surgery-home-care/"]) .who-ico) svg>:nth-child(1){animation:beat 1.8s ease-in-out infinite}
+:is(.card-link[href="/post-surgery-home-care/"] .svc-ico,.who-card:has(a[href="/post-surgery-home-care/"]) .who-ico) svg>:nth-child(2){animation:spinP 3.6s ease-in-out infinite}
+:is(.card-link[href="/altcs-home-care/"] .svc-ico,.who-card:has(a[href="/altcs-home-care/"]) .who-ico) svg>:nth-child(2){animation:slideL 2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.svc-ico svg *,.who-ico svg *{animation:none!important}}

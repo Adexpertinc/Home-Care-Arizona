@@ -1,0 +1,93 @@
+section.art-who ul.who-grid li.who-card span.who-ico{width:76px!important;height:76px!important;min-width:76px;flex:0 0 76px}
+section.art-who ul.who-grid li.who-card span.who-ico svg{width:50px!important;height:50px!important}
+@media (max-width:767px){
+section.art-who ul.who-grid li.who-card span.who-ico{width:66px!important;height:66px!important;min-width:66px;flex:0 0 66px}
+section.art-who ul.who-grid li.who-card span.who-ico svg{width:44px!important;height:44px!important}}
+
+/* v61 section intros: full width, normal wrapping (fewer lines) */
+html body main .sec-head[class],html body main .art-head[class]{max-width:1120px!important}
+html body main .sec-head p,html body main .art-head p,html body main p.sec-intro{max-width:1120px!important;text-wrap:pretty!important}
+html body main .sec-head p,html body main .art-head p,html body main p.sec-intro,html body main .sec-head p[class],html body main .sec-head > p:nth-child(n){text-wrap:wrap!important;text-wrap-style:auto!important}
+
+/* trust boxes under the hero: same design as service pages */
+html body main section.trust.trust-v5[class]{background:transparent!important;padding:36px 0 8px!important}
+html body main section.trust.trust-v5[class] ul.wrap{background:transparent!important;border:0!important;box-shadow:none!important;display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:18px!important}
+html body main section.trust.trust-v5[class] ul.wrap > li:nth-child(n){background:#fff!important;border:1px solid #DCE6F2!important;border-radius:16px!important;padding:16px 18px!important;display:flex!important;align-items:center;gap:14px;box-shadow:0 6px 16px -8px rgba(11,37,69,.14)!important}
+html body main section.trust.trust-v5[class] .tr-bub{width:56px!important;height:56px!important;min-width:56px;border-radius:14px!important;background:#EAF2FB!important;box-shadow:none!important;border:0!important;display:grid!important;place-items:center}
+html body main section.trust.trust-v5[class] li:nth-child(even) .tr-bub{background:#E6F4F1!important}
+html body main section.trust.trust-v5[class] .tr-bub svg{width:32px!important;height:32px!important}
+@media (max-width:1000px){html body main section.trust.trust-v5[class] ul.wrap{grid-template-columns:1fr 1fr!important}}
+@media (max-width:560px){html body main section.trust.trust-v5[class] ul.wrap{grid-template-columns:1fr!important;gap:12px!important}}
+html body main section.trust.trust-v5[class][class]{padding-bottom:56px!important}@media (max-width:899px){html body main section.trust.trust-v5[class][class]{padding-bottom:36px!important}}
+html body main > section:has(+ section.cta)[class][class]{background-color:#fff!important;background-image:none!important}
+
+/* MOBILE consistency (all pages): equal section spacing, left-aligned text, photo before text */
+@media (max-width:899px){
+html body main > section.band[class]:not(.hero):not(.trust){padding-top:64px!important;padding-bottom:64px!important}
+html body main > section.band.crf.sp-form[class]{padding-bottom:64px!important}
+html body main > section.band.reviews[class]{padding-top:64px!important}
+html body main > section.cta[class]{padding-top:32px!important}
+html body main section .sec-head,html body main section .sec-head[class] > *,html body main section h2,html body main section .sec-intro,html body main section .eyebrow,html body main section .art-head,html body main section .art-head[class] > *,html body main section .rvc-head,html body main section .ct-what-head,html body main section .crf-head[class] > *,html body main section.ab-text p,html body main section.ab-text .wrap{text-align:left!important;margin-left:0!important;margin-right:0!important}
+html body main section h2::after{margin-left:0!important;margin-right:auto!important}
+html body main section .sec-head.center,html body main section .crf-head[class]{text-align:left!important;margin-left:0!important}
+html body main section .sc-btn,html body main section .sbn-btn,html body main section .rvp-more{justify-content:flex-start!important}
+html body main section .sec-head,html body main section .art-head,html body main section .rvc-head,html body main section .ct-what-head{margin-bottom:24px!important}
+html body main section :is(.card-grid,.rvp-grid,.rvc-grid,.ct-steps,.why-grid,.st2-grid,.pw-grid,.who-grid,.ct-info-list,.nr-col,.a3-txt,.faq-list,.ab-pay-grid){gap:16px!important}
+/* photo first */
+html body main section :is(.sc-grid,.sd-grid,.sp-card,.ct-visit-grid,.ps-grid,.art-split,.vx-grid,.sb-grid,.pfc-in,.dv-card,.split,.cta-card):not(.fh-grid){display:flex!important;flex-direction:column!important}
+html body main section.sp-about3 > .wrap,html body main section.sp-who > .wrap,html body main section.sp-banner > .wrap,html body main section.st2-one > .wrap{display:flex!important;flex-direction:column!important}
+html body main section :is(.sc-pics,.a3-pics,.who-pic,.sd-pic,.sp-text-pic,.why-pic,.ct-visit-pic,.ps-side,.art-pic,.vx-media,.sb-pic,.sbn-pic,.pfc-pic,.dv-photo,.cta-pic,.ct-pic,.st2-pic,.pfc-art){order:-1!important;margin-top:0!important;margin-bottom:24px!important;width:100%}
+html body main section.st2-one .st2-grid[class]{display:flex!important;flex-direction:column}
+}
+@media (max-width:899px){
+html body main > section.band.crf.sp-form[class][class][class]{padding-top:64px!important;padding-bottom:64px!important}
+html body main > section.band.crf.sp-form[class][class] + section.band.reviews[class][class],html body main > section.band.crf.sp-form[class][class] + script + section.band.reviews[class][class],html body main > section.band.reviews[class][class][class]{padding-top:64px!important;padding-bottom:64px!important}
+html body main section.sp-text[class] .sp-card.sp-card[class]{display:flex!important;flex-direction:column!important}
+html body main section.st2-one[class] .st2-grid.st2-grid[class]{display:contents!important}
+html body main section :is(.lc4-grid,.p3-grid){display:flex!important;flex-direction:column!important}
+html body main section :is(.split-pic,.lc4-pics,.p3-pic){order:-1!important;margin:0 0 24px!important;width:100%}
+}
+
+/* PHONE spacing v2: 60px top/bottom per section, 30px between items (all pages) */
+@media (max-width:899px){
+html body main > section.band[class][class][class]:not(.hero):not(.trust){padding-top:60px!important;padding-bottom:60px!important}
+html body main > section.band.mob-same[class][class][class]{padding-top:0!important}
+html body main > section.cta[class][class]{padding-top:30px!important}
+html body main section :is(.card-grid,.rvp-grid,.rvc-grid,.ct-steps,.why-grid,.st2-grid,.pw-grid,.who-grid,.ct-info-list,.nr-col,.nr-list,.a3-txt,.faq-list,.ab-pay-grid,.rev-grid,.bl-grid,.fh-body,.pfc-points,.wq-list,.steps,.city-cards .who-grid){gap:30px!important;row-gap:30px!important}
+html body main section :is(.sec-head,.art-head,.rvc-head,.ct-what-head,.rev-top,.crf-head){margin-bottom:30px!important}
+html body main section :is(.sc-pics,.a3-pics,.who-pic,.sd-pic,.sp-text-pic,.why-pic,.ct-visit-pic,.ps-side,.art-pic,.vx-media,.sb-pic,.sbn-pic,.pfc-pic,.dv-photo,.cta-pic,.ct-pic,.st2-pic,.pfc-art,.split-pic,.lc4-pics,.p3-pic){margin-bottom:30px!important}
+html body main section .fh-group{margin-bottom:30px!important}
+/* homepage form tabs: smaller, with breathing room */
+html body main section.crf .crf-tabs[class]{gap:10px!important;margin:6px 0 30px!important}
+html body main section.crf .crf-tabs button{min-height:46px!important;padding:8px 10px!important;font-size:14px!important;border-radius:12px!important}
+html body main section.crf .crf-tabs button .ico{width:26px!important;height:26px!important;flex:0 0 26px}
+html body main section.crf .crf-tabs button .ico svg{width:16px!important;height:16px!important}
+}
+@media (max-width:899px){html body main > section.band.reviews[class][class][class][class]:not(.hero):not(.trust){padding-top:60px!important;padding-bottom:60px!important}html body main > section.band.mob-same.mob-same[class][class][class]:not(.hero):not(.trust){padding-top:0!important}}
+@media (max-width:899px){html body main section.crf[class] .crf-card .crf-tabs.crf-tabs[class] button[role=tab]{min-height:44px!important;padding:7px 10px!important;font-size:13.5px!important;line-height:1.25!important;border-radius:12px!important;gap:8px!important}html body main section.crf[class] .crf-card .crf-tabs.crf-tabs[class]{gap:8px!important;padding:10px!important;margin-bottom:24px!important}html body main section.crf[class] .crf-card .crf-tabs[class] button .ico{width:24px!important;height:24px!important;min-width:24px!important}}
+@media (max-width:899px){html body main section.crf[class] .crf-card .crf-tabs[class] button .ico{display:none!important}html body main section.crf[class] .crf-card .crf-tabs.crf-tabs[class] button[role=tab]{justify-content:center!important;text-align:center!important}}
+
+/* Read more links in "Getting started is simple" */
+.process .step .step-more{display:inline-flex!important;align-items:center;justify-content:center;gap:8px;margin-top:16px;min-height:48px;width:max-content!important;max-width:100%;white-space:nowrap!important;flex-wrap:nowrap;padding:0 22px!important;border-radius:10px;background:#0E7C72!important;color:#fff!important;font-weight:700;font-size:16px;line-height:1;text-decoration:none;transition:background .2s,transform .2s}
+.process .step .step-more::after{content:"";width:16px;height:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .2s}
+.process .step .step-more:hover{background:#0A635B!important;color:#fff!important}
+.process .step .step-more:hover::after{transform:translateX(3px)}
+
+/* Home Care Options: two photo cards (Private-pay / ALTCS) */
+main .card-grid.opt-grid2{gap:28px!important;max-width:1080px!important}
+main .card-grid.opt-grid2 .opt-card{display:flex!important;flex-direction:column;padding:0!important;overflow:hidden;border-radius:24px!important;border:1px solid #DCE6F2!important;background:#fff!important;box-shadow:0 18px 40px -26px rgba(11,37,69,.35)!important;transition:transform .25s ease,box-shadow .25s ease}
+main .card-grid.opt-grid2 .opt-card:hover{transform:translateY(-5px);box-shadow:0 26px 48px -26px rgba(11,37,69,.42)!important}
+main .card-grid.opt-grid2 .opt-pic{margin:0;height:250px;overflow:hidden}
+main .card-grid.opt-grid2 .opt-pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+main .card-grid.opt-grid2 .opt-card:hover .opt-pic img{transform:scale(1.04)}
+main .card-grid.opt-grid2 .card-body{position:relative;display:flex;flex-direction:column;flex:1;padding:0 30px 30px!important}
+main .card-grid.opt-grid2 .opt-ico{display:grid;place-items:center;width:66px;height:66px;margin:-33px 0 16px;border-radius:18px;background:#fff;color:#2460A7;box-shadow:0 12px 26px -12px rgba(11,37,69,.35)}
+main .card-grid.opt-grid2 .opt-card:nth-child(2) .opt-ico{color:#0E7C72}
+main .card-grid.opt-grid2 .opt-ico svg{width:32px;height:32px}
+main .card-grid.opt-grid2 h3{margin:0 0 10px!important;font-size:26px!important}
+main .card-grid.opt-grid2 p{flex:1}
+main .card-grid.opt-grid2 .more{align-self:flex-start;display:inline-flex!important;align-items:center;gap:8px;margin-top:18px;min-height:48px;padding:0 22px!important;border-radius:12px;background:#2460A7;color:#fff!important;font-weight:700;border:0!important}
+main .card-grid.opt-grid2 .opt-card:nth-child(2) .more{background:#0E7C72}
+@media (max-width:899px){main .card-grid.opt-grid2 .opt-pic{height:210px}main .card-grid.opt-grid2 .card-body{padding:0 22px 24px!important}}
+
+.process .step > .step-more{grid-column:-2 / -1!important;justify-self:start!important}

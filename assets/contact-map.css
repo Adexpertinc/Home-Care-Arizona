@@ -1,0 +1,5 @@
+/* Contact page: real Google Map of the office, under the office details */
+html body main section.ct-visit .ct-map-wrap{margin-top:48px}
+html body main section.ct-visit .ct-map{margin:0;border-radius:24px;overflow:hidden;background:#fff;border:1px solid #DCE6F2;box-shadow:0 22px 44px -22px rgba(11,37,69,.35);height:440px}
+html body main section.ct-visit .ct-map iframe{display:block;width:100%;height:100%;border:0}
+@media (max-width:899px){html body main section.ct-visit .ct-map-wrap{margin-top:30px}html body main section.ct-visit .ct-map{height:340px;border-radius:18px}}

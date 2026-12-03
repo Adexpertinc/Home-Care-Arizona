@@ -1,0 +1,29 @@
+/* "See how we care for families": video left in a framed card, story right. Brand colors only. */
+main>.band.ivid.vx{background:#fff;padding-top:clamp(56px,7vw,96px);padding-bottom:clamp(56px,7vw,96px)}
+.vx-grid{display:grid;gap:48px;align-items:center}
+@media (min-width:960px){.vx-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:72px}}
+.vx-media{position:relative;padding:24px 32px 48px 0}
+.vx-outline{position:absolute;top:0;left:40px;right:8px;bottom:72px;border:2px solid color-mix(in srgb,#0E7C72 45%,white);border-radius:22px;pointer-events:none}
+.vx-dots{position:absolute;top:-14px;right:0;width:96px;height:96px;background-image:radial-gradient(color-mix(in srgb,#2460A7 55%,white) 2px,transparent 2.5px);background-size:16px 16px;pointer-events:none}
+.vx-media .ivid-frame{position:relative;z-index:1;max-width:none;margin:0;aspect-ratio:4/3;border-radius:18px;box-shadow:0 26px 50px -26px rgba(11,37,69,.45)}
+.vx-media .ivid-play{width:76px;height:76px;background:#2460A7;box-shadow:0 0 0 12px rgba(255,255,255,.35),0 12px 28px rgba(0,0,0,.35)}
+.vx-media .ivid-frame::after{content:"Watch video";position:absolute;left:50%;top:calc(50% + 62px);transform:translateX(-50%);padding:6px 14px;border-radius:999px;background:rgba(11,37,69,.78);color:#fff;font:700 14px/1 "Plus Jakarta Sans",sans-serif;pointer-events:none}
+.vx-media .ivid-frame:has(iframe)::after{display:none}
+.vx-inset{position:absolute;z-index:2;right:0;bottom:0;width:38%;aspect-ratio:4/3;object-fit:cover;border:6px solid #fff;border-radius:16px;box-shadow:0 18px 36px -18px rgba(11,37,69,.45)}
+.vx-copy .eyebrow{margin:0 0 12px}
+.vx-copy h2{margin:0}
+.vx-line{display:block;width:64px;height:4px;margin:20px 0 24px;border-radius:4px;background:#2460A7}
+.vx-lead{margin:0 0 16px;font-size:19px;line-height:1.65;color:#0B2545}
+.vx-body{margin:0;font-size:17px;line-height:1.7;color:color-mix(in srgb,#0B2545 78%,white)}
+.vx-person{display:flex;align-items:center;gap:16px;margin:28px 0 0;padding:24px 0 0;border-top:1px solid color-mix(in srgb,#0B2545 12%,white)}
+.vx-avatar{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#F3F7FB;border:1px solid color-mix(in srgb,#2460A7 25%,white);color:#2460A7;font:800 18px/1 "Plus Jakarta Sans",sans-serif}
+.vx-name{margin:0;font:700 19px/1.3 "Plus Jakarta Sans",sans-serif;color:#0B2545}
+.vx-role{margin:2px 0 0;font-size:15px;color:color-mix(in srgb,#0B2545 72%,white)}
+.vx-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;margin-top:28px}
+.vx-btn{height:52px;padding:0 28px;border-radius:12px;background:#0B2545;color:#fff;font-weight:700}
+.vx-btn:hover{background:#2460A7;color:#fff}
+.vx-link{font-weight:700;color:#2460A7;text-decoration:none}
+.vx-link:hover{text-decoration:underline;text-underline-offset:.2em}
+@media (max-width:599px){.vx-media{padding:16px 16px 40px 0}.vx-outline{left:24px}.vx-dots{width:64px;height:64px}.vx-lead{font-size:18px}}
+.vx-media .ivid-frame{aspect-ratio:1/0.86}
+.vx-ctas{margin-top:32px}

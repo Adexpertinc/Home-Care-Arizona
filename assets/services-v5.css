@@ -1,0 +1,63 @@
+/* Services section styled like the v5 design: photo cards with an icon badge. */
+main>.band.svc-grid{background:#fff;padding:96px 0}
+.svc-grid .sec-head.center{max-width:760px;margin:0 auto 44px;text-align:center}
+.svc-grid .sec-head .eyebrow{display:inline-flex;align-items:center;gap:10px;justify-content:center;font-family:"Plus Jakarta Sans",sans-serif;font-size:13px;font-weight:700;letter-spacing:.1em;color:#0E7C72;margin:0 0 12px}
+.svc-grid .sec-head .eyebrow::after{content:"";width:44px;height:2px;border-radius:2px;background:currentColor;opacity:.5}
+.svc-grid .sec-head .sec-intro{font-size:18px!important;line-height:1.6!important;color:#3D4B5C!important;margin:12px auto 0}
+.svc-grid .card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))!important;gap:22px}
+.svc-grid .card{overflow:visible;background:#fff;border:1px solid #E1E8F0;border-radius:16px;box-shadow:0 6px 20px rgba(11,37,69,.05);transition:transform .2s,box-shadow .2s,border-color .2s}
+.svc-grid .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(11,37,69,.12);border-color:#C7D6E8}
+.svc-grid .card-pic{display:block;overflow:hidden;border-radius:16px 16px 0 0}
+.svc-grid .card-pic img{aspect-ratio:4/3;width:100%;object-fit:cover}
+.svc-grid .card-body{position:relative;display:flex;flex-direction:column;gap:8px;flex:1;padding:34px 22px 22px}
+.svc-grid .svc-ico{position:absolute;top:-26px;left:20px;width:52px;height:52px;border-radius:14px;background:#fff;box-shadow:0 8px 20px rgba(11,37,69,.14);display:grid;place-items:center}
+.svc-grid .svc-ico svg{width:34px;height:34px}
+.svc-grid .card h3{margin:0;font-size:19px;font-weight:700;color:#0B2545}
+.svc-grid .card p{margin:0;flex:1;font-size:15.5px!important;line-height:1.55!important;color:#3D4B5C!important;-webkit-line-clamp:unset;display:block;overflow:visible}
+.svc-grid .more{margin-top:6px;display:flex;align-items:center;gap:6px;font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;font-size:14px;color:#2460A7}
+@media (max-width:599px){main>.band.svc-grid{padding:64px 0}}
+
+/* Trust strip like v5: one white card, four columns, icon bubbles */
+.trust.trust-v5{background:transparent;padding:8px 0 24px;border:0}
+.trust-v5 ul{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:0;padding:0!important;max-width:1200px;margin:0 auto;
+  background:#fff;border:1px solid #E1E8F0;border-radius:16px;box-shadow:0 20px 50px rgba(11,37,69,.12);overflow:hidden}
+.trust-v5 li{display:flex;align-items:center;gap:14px;padding:22px 24px!important;margin:0;border:0!important;background:none!important}
+.trust-v5 li+li{border-left:1px solid #E1E8F0!important}
+.trust-v5 .tr-bub{flex:none;width:50px;height:50px;border-radius:50%;background:#F3F7FB;display:grid;place-items:center}
+.trust-v5 .tr-txt{font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;font-size:16px;line-height:1.3;color:#0B2545}
+@media (max-width:999px){.trust-v5 ul{grid-template-columns:1fr 1fr;margin:0 16px}.trust-v5 li:nth-child(3){border-left:0!important}.trust-v5 li:nth-child(n+3){border-top:1px solid #E1E8F0!important}}
+@media (max-width:420px){.trust-v5 li{padding:16px!important;gap:10px}.trust-v5 .tr-bub{width:40px;height:40px}.trust-v5 .tr-txt{font-size:14px}}
+
+/* trust: no heavy shadow, soft light-blue ground shared with services */
+.trust.trust-v5{background:#F3F7FB;padding:40px 0 8px}
+main>.band.svc-grid{background:#F3F7FB}
+.trust-v5 ul{box-shadow:none!important;border-color:#DCE6F1}
+.trust-v5 .tr-link{display:flex;align-items:center;gap:14px;width:100%;color:inherit;text-decoration:none;border-radius:12px}
+.trust-v5 .tr-link:hover .tr-txt{color:#2460A7;text-decoration:underline;text-underline-offset:.2em}
+.trust-v5 .tr-link:focus-visible{outline:3px solid #2460A7;outline-offset:4px}
+.trust-v5 .tr-sub{display:block;margin-top:2px;font-family:"Source Sans 3",sans-serif;font-weight:400;font-size:15px;color:#4A5B70}
+.trust-v5 .tr-txt{font-size:17px}
+.svc-grid .card{box-shadow:none}
+
+/* ===== Services: larger text, better spacing, hover ===== */
+.trust.trust-v5{padding:40px 0 0}
+main>.band.svc-grid{padding-top:56px!important;padding-bottom:104px!important}
+.svc-grid .sec-head.center{margin-bottom:40px}
+.svc-grid .card-grid{gap:28px!important}
+.svc-grid .card-body{padding:38px 24px 26px!important;gap:10px}
+.svc-grid .card h3{font-size:21px!important;line-height:1.25}
+.svc-grid .card p{font-size:18px!important;line-height:1.6!important;color:#33414F!important}
+.svc-grid .more{font-size:16.5px!important;margin-top:8px}
+/* hover: lift, photo zoom, title and link turn blue, arrow moves */
+.svc-grid .card{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s,border-color .25s}
+.svc-grid .card:hover,.svc-grid .card:focus-visible{transform:translateY(-6px);border-color:#2460A7;box-shadow:0 22px 44px -18px rgba(36,96,167,.35)}
+.svc-grid .card-pic img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.svc-grid .card:hover .card-pic img{transform:scale(1.05)}
+.svc-grid .card:hover h3{color:#2460A7}
+.svc-grid .more svg,.svc-grid .more .icon{transition:transform .25s}
+.svc-grid .card:hover .more svg,.svc-grid .card:hover .more .icon{transform:translateX(4px)}
+.svc-grid .svc-ico{transition:transform .25s}
+.svc-grid .card:hover .svc-ico{transform:translateY(-3px)}
+.svc-grid .card:focus-visible{outline:3px solid #2460A7;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.svc-grid .card,.svc-grid .card-pic img,.svc-grid .svc-ico{transition:none}.svc-grid .card:hover{transform:none}.svc-grid .card:hover .card-pic img{transform:none}}
+@media (min-width:1000px) and (max-width:1180px){.svc-grid .card-grid{grid-template-columns:repeat(3,1fr)!important}}

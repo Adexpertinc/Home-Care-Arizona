@@ -1,0 +1,113 @@
+/* Homepage refinement, following the client's "Clear Trust" mockups.
+   Same brand colors (#2460A7, #0B2545, #0E7C72, #F3F7FB), same fonts. Text unchanged. */
+
+:root{--duo:color-mix(in srgb,var(--color-primary) 16%,white)}
+
+/* ---------- Duotone icon style: blue line + light blue fill ---------- */
+.crf-tabs .ico svg,.trust li svg{stroke:var(--color-primary)}
+.crf-tabs .ico svg path{fill:var(--duo)}
+
+/* ---------- Hero: light, photo on the right, teal wave ---------- */
+.hero-home.hero-video{background:#fff}
+.hero-home h1,.hero-home .hero-rating{color:var(--color-dark)}
+.hero-home .lead{color:#374151}
+.hero-home .btn-accent{background:var(--color-accent);color:#fff}
+.hero-home .btn-accent:hover{background:color-mix(in srgb,var(--color-accent) 85%,black);color:#fff}
+.hero-home .hero-in:before{display:none}
+.hero-home.hero-video::before{display:none}
+.hero-home .wave{height:56px}
+.hero-home .wave-fill{fill:var(--color-light)}
+.hero-home .wave-line{stroke:var(--color-accent);stroke-width:6;opacity:1}
+.hero-home .btns .btn{min-height:54px}
+
+@media (min-width:900px){
+  .hero-home.hero-video{min-height:min(78vh,700px)}
+  .hero-home .hero-pic{left:44%;right:0;width:auto}
+  .hero-home.hero-video::after{content:"";position:absolute;top:0;bottom:0;left:44%;width:20%;z-index:-1;pointer-events:none;
+    background:linear-gradient(90deg,#fff 0%,#fff 12%,rgba(255,255,255,.8) 40%,rgba(255,255,255,0) 100%)}
+  .hero-home .hero-in{padding-top:64px;padding-bottom:110px}
+  .hero-home .hero-in>h1{max-width:12ch}
+  .hero-home .hero-in>.lead{max-width:40ch}
+  .hero-home .btns .btn{flex:0 0 auto;min-width:210px}
+}
+@media (max-width:899px){
+  .hero-home.hero-video{display:flex;flex-direction:column}
+  .hero-home .hero-in{order:-1;margin-top:0;padding-top:28px;padding-bottom:24px}
+  .hero-home .hero-pic{order:0;height:clamp(220px,58vw,420px)}
+  .hero-home .wave{position:relative;bottom:auto;margin-top:-28px;order:1}
+  .hero-home .vid-toggle{top:auto;bottom:44px}
+}
+
+/* ---------- Care request form: tab bar on top, compact fields ---------- */
+.hero-home+.crf{padding-top:clamp(24px,3vw,40px)}
+.hero-home+.crf .crf-card{margin-top:0}
+.crf-card{display:flex;flex-direction:column;border:1px solid #e3e8ef;box-shadow:0 20px 40px -24px rgba(11,37,69,.25);padding:clamp(18px,2.6vw,32px)}
+.crf-tabs{order:-1;gap:10px;margin-bottom:22px}
+.crf-head{text-align:left;margin-bottom:18px}
+.crf-head .sec-intro{margin-left:0}
+.crf-tabs button{border:0;background:var(--color-light);justify-content:center;min-height:56px;transition:background-color .18s,color .18s}
+.crf-tabs button:hover{background:color-mix(in srgb,var(--color-primary) 10%,white)}
+.crf-tabs button[aria-selected=true]{background:var(--color-primary);color:#fff;box-shadow:0 8px 18px -10px var(--color-primary)}
+.crf-tabs .ico{background:none!important;width:auto;height:auto}
+.crf-tabs button[aria-selected=true] .ico svg{stroke:#fff}
+.crf-tabs button[aria-selected=true] .ico svg path{fill:rgba(255,255,255,.18)}
+.crf-tabs button:focus-visible{outline:3px solid var(--color-primary);outline-offset:2px}
+
+.crf input:not([type=checkbox]):not([type=radio]),.crf select,.crf textarea{margin-top:6px}
+@media (min-width:900px){
+  .crf-panel form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 18px;align-items:start}
+  .crf-panel form>*{grid-column:1/-1}
+  .crf-panel form>.row2{display:contents}
+  .crf-panel form>.row2>*{grid-column:auto}
+  .crf-panel form>.hp{position:absolute}
+}
+@media (max-width:899px){.crf .row2{gap:14px;margin-bottom:14px}}
+
+/* checkboxes inline, no boxes around them */
+.crf-checks{margin:4px 0 0}
+.chk-grid{display:flex;flex-wrap:wrap;gap:6px 26px}
+.chk{border:0;padding:6px 0;min-height:40px;background:none!important}
+.chk input{width:20px;height:20px}
+.chk:has(input:focus-visible){outline:3px solid var(--color-primary);outline-offset:2px;border-radius:6px}
+
+/* yes / no side by side */
+@media (min-width:760px){.crf-yn{grid-template-columns:1fr 1fr;gap:24px}}
+.crf-yn{margin:4px 0 6px}
+.pill:hover span{border-color:var(--color-primary)}
+
+/* teal submit, centered */
+.crf-submit{display:flex;width:auto;min-width:min(340px,100%);justify-self:center;margin:8px auto 0;min-height:54px}
+.crf .small{text-align:center;margin-top:10px}
+
+/* ---------- Video section ---------- */
+.ivid{padding-bottom:clamp(40px,5vw,64px)}
+.ivid .sec-head{margin-bottom:28px}
+.ivid-frame{max-width:1040px;box-shadow:0 24px 50px -24px rgba(11,37,69,.45),0 0 0 1px rgba(11,37,69,.06)}
+.ivid-frame img{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.ivid-frame::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(0deg,color-mix(in srgb,var(--color-dark) 35%,transparent) 0%,transparent 40%)}
+.ivid-frame:has(iframe)::after{display:none}
+.ivid-play{z-index:2;box-shadow:0 0 0 10px rgba(255,255,255,.35),0 12px 30px rgba(0,0,0,.35);transition:transform .25s cubic-bezier(.2,.7,.2,1),background-color .2s,box-shadow .25s}
+.ivid-frame:hover .ivid-play,.ivid-play:focus-visible{transform:translate(-50%,-50%) scale(1.07);box-shadow:0 0 0 14px rgba(255,255,255,.4),0 14px 34px rgba(0,0,0,.4)}
+.ivid-play:focus-visible{outline:3px solid #fff;outline-offset:4px}
+@media (hover:hover){.ivid-frame:hover img{transform:scale(1.02)}}
+.ivid-alt{margin-top:16px}
+.ivid-alt a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;font-weight:600;color:var(--color-primary);text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--color-primary) 35%,transparent);text-underline-offset:.22em}
+.ivid-alt a:hover{text-decoration-color:currentColor}
+
+/* ---------- Trust strip ---------- */
+.trust{padding:0;border-top:1px solid #e3e8ef;border-bottom:1px solid #e3e8ef}
+.trust ul{gap:0;padding-top:20px;padding-bottom:20px}
+.trust li{padding:6px 26px}
+.trust li svg,.trust li .icon{flex:none;box-sizing:content-box;padding:6px;border-radius:50%;background:color-mix(in srgb,var(--color-accent) 12%,white)}
+@media (min-width:900px){
+  .trust ul{justify-content:space-between}
+  .trust li+li{border-left:1px solid #e3e8ef}
+}
+@media (max-width:899px){
+  .trust ul{display:grid;grid-template-columns:1fr 1fr;padding:8px 20px}
+  .trust li{padding:12px 6px}
+  .trust li:nth-child(n+3){border-top:1px solid #e3e8ef}
+}
+@media (prefers-reduced-motion:reduce){.ivid-frame img,.ivid-play{transition:none}.ivid-frame:hover img{transform:none}}
+@media (max-width:599px){.ivid-play{width:64px;height:64px;box-shadow:0 0 0 7px rgba(255,255,255,.35),0 10px 24px rgba(0,0,0,.35)}}

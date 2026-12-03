@@ -1,0 +1,92 @@
+/* ===== Getting started is simple ===== */
+main>.band.process{background:#F3F7FB}
+.process .sec-head.center{max-width:720px;margin:0 auto 48px;text-align:center}
+.process .sec-head .eyebrow{display:inline-flex;align-items:center;gap:10px;color:#0E7C72;font-size:14px;letter-spacing:.1em}
+.process .sec-head .eyebrow::after{content:"";width:44px;height:2px;border-radius:2px;background:currentColor;opacity:.5}
+.process .steps{position:relative;display:grid;gap:24px;max-width:1200px;margin:0 auto}
+@media (min-width:860px){
+  .process .steps{grid-template-columns:repeat(3,1fr);gap:28px}
+  .process .steps::before{content:"";position:absolute;top:56px;left:16%;right:16%;border-top:2px dashed #B9CCE2;z-index:0}
+}
+.process .step{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:34px 28px 30px!important;background:#fff;border:1px solid #DCE6F1;border-radius:20px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.process .step:hover{transform:translateY(-4px);border-color:#2460A7;box-shadow:0 20px 40px -22px rgba(36,96,167,.4)}
+.process .step:not(:last-child):after{display:none}
+.process .step-ico{position:relative;width:76px!important;height:76px!important;margin:0 0 22px!important;border-radius:50%;background:#DCE9F7!important;color:#2460A7!important;box-shadow:0 0 0 8px #fff}
+.process .step-ico svg{width:34px;height:34px;stroke:#1E3A5F}
+.process .step-n{top:-6px!important;right:-6px!important;width:32px!important;height:32px!important;border-radius:50%;background:#0E7C72!important;color:#fff!important;font:800 15px/32px "Plus Jakarta Sans",sans-serif!important;box-shadow:0 0 0 3px #fff}
+.process .step h3{margin:0 0 10px;font-size:21px}
+.process .step p{margin:0;font-size:18px!important;line-height:1.6!important;color:#33414F!important}
+
+/* ===== Reviews: soft background, one-row carousel, card shadows ===== */
+main>.band.hca-rev{background:linear-gradient(180deg,#fff 0%,#F3F7FB 100%);padding-top:88px!important;padding-bottom:88px!important}
+.hca-rev .rev-top{display:flex;align-items:center;justify-content:space-between;gap:24px 40px;flex-wrap:wrap}
+.hca-rev .rev-top .sec-head{margin:0;max-width:640px}
+.hca-rev .rating-card{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:18px 22px!important;border-radius:16px;background:#fff;border:1px solid #DCE6F1;box-shadow:0 14px 30px -18px rgba(11,37,69,.35);text-align:left}
+.hca-rev .rating-card>svg{display:none}
+.hca-rev .rc-num{margin:0!important;font-size:42px;line-height:1}
+.hca-rev .stars-pct,.hca-rev .rc-count{margin:0!important}
+.hca-rev .rating-card .btn{min-height:48px;padding:0 20px}
+.hca-rev .rv-wrap{margin-top:36px}
+.hca-rev .rev-grid{display:grid!important;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/3);grid-template-columns:none!important;gap:24px;
+  overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:8px 4px 24px;margin:0 -4px;scrollbar-width:none}
+.hca-rev .rev-grid::-webkit-scrollbar{display:none}
+.hca-rev .rev-grid:focus-visible{outline:3px solid #2460A7;outline-offset:4px;border-radius:16px}
+.hca-rev .rev{scroll-snap-align:start;display:flex;flex-direction:column;padding:26px 26px 22px;margin:0;background:#fff;border:1px solid #E1E8F0;border-radius:18px;box-shadow:0 18px 36px -20px rgba(11,37,69,.3)}
+.hca-rev .rev blockquote{margin:0;padding:0;background:none;box-shadow:none;flex:1}
+.hca-rev .rev blockquote p{font-size:18px!important;line-height:1.6!important;color:#33414F!important}
+.hca-rev .rev-stars{color:#F5A524;font-size:18px;letter-spacing:2px;margin:0 0 10px}
+.hca-rev .rev-by{margin-top:14px;padding-top:14px;border-top:1px solid #E6EDF5;display:flex;flex-direction:column}
+.hca-rev .rev-by strong{font-size:17px;color:#0B2545}
+.hca-rev .rev-by span{font-size:15px;color:#4A5B70}
+.rv-ctrl{display:flex;justify-content:center;gap:12px;margin-top:4px}
+.rv-btn{width:52px;height:52px;border-radius:50%;border:1px solid #CFDBE8;background:#fff;color:#2460A7;display:grid;place-items:center;cursor:pointer;box-shadow:0 8px 18px -10px rgba(11,37,69,.35);transition:background-color .2s,color .2s,opacity .2s}
+.rv-btn:hover:not(:disabled){background:#2460A7;color:#fff;border-color:#2460A7}
+.rv-btn:disabled{opacity:.35;cursor:default}
+.rv-btn:focus-visible{outline:3px solid #2460A7;outline-offset:3px}
+@media (max-width:999px){.hca-rev .rev-grid{grid-auto-columns:calc((100% - 24px)/2)}}
+@media (max-width:640px){.hca-rev .rev-grid{grid-auto-columns:86%}}
+@media (min-width:900px){
+  .hca-rev .rev-top{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:40px}
+  .hca-rev .rating-card{flex-wrap:nowrap;width:auto;max-width:none}
+  .hca-rev .rating-card .btn{width:auto!important;white-space:nowrap;margin:0}
+}
+.hca-rev .rev-top .sec-head .sec-intro{margin-bottom:0}
+@media (min-width:900px){.hca-rev .rev-top{grid-template-columns:minmax(0,1fr) minmax(0,400px)}.hca-rev .rating-card{flex-wrap:wrap;max-width:400px}.hca-rev .rating-card .btn{flex:1 1 100%;width:100%!important}}
+/* v2: light card tint, client initial avatar, equal text length with Read more */
+.rev{background:linear-gradient(180deg,#F6F9FD 0%,#fff 60%)!important;position:relative}
+.rev::after{content:"\201C";position:absolute;top:8px;right:22px;font:800 72px/1 Georgia,serif;color:#DCE8F5;pointer-events:none}
+.rev blockquote{flex:0 0 auto}
+.rev blockquote p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;min-height:calc(1.6em*4);margin:0!important}
+.rev.is-open blockquote p{-webkit-line-clamp:unset;display:block}
+.rev-more{align-self:flex-start;margin:10px 0 0;padding:6px 0;background:none;border:0;color:#2460A7;font:700 17px/1.3 "Plus Jakarta Sans",sans-serif;cursor:pointer;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+.rev-more[hidden]{display:block!important;visibility:hidden}
+.rev-by{flex-direction:row!important;align-items:center;gap:14px;margin-top:auto!important}
+.rev-av{flex:0 0 52px;width:52px;height:52px;border-radius:50%;background:#E6EFF9;color:#2460A7;display:flex;align-items:center;justify-content:center;font:800 21px/1 "Plus Jakarta Sans",sans-serif;border:2px solid #fff;box-shadow:0 0 0 2px #DCE8F5}
+.rev-by .rev-who{display:flex;flex-direction:column;min-width:0}
+.hca-rev .rev-grid{align-items:start}
+/* v3: mint background, real photo beside the carousel, flat cards */
+main>.band.hca-rev{background:#EEF7F4!important;background-image:none!important}
+.hca-rev .rev{background:#fff!important;border:1px solid #D3E8E1!important;box-shadow:none!important;border-radius:20px;transition:border-color .25s,transform .25s}
+.hca-rev .rev:hover{border-color:#0E7C72!important;transform:translateY(-3px)}
+.hca-rev .rev::after{color:#D6EEE7}
+.hca-rev .rev-av{background:#0E7C72;color:#fff;box-shadow:none;border:0}
+.hca-rev .rev-more{color:#0E7C72}
+.rv-feature{display:grid;gap:24px;margin-top:36px}
+.rv-photo{position:relative;margin:0;border-radius:24px;overflow:hidden;min-height:300px;background:#0B2545}
+.rv-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.rv-photo figcaption{position:absolute;left:18px;right:18px;bottom:18px;display:flex;align-items:center;gap:12px;background:#fff;border-radius:16px;padding:14px 16px;font:600 17px/1.3 "Source Sans 3",sans-serif;color:#0B2545}
+.rv-photo figcaption b{font:800 20px/1 "Plus Jakarta Sans",sans-serif}
+.rv-g{flex:0 0 40px;height:40px;border-radius:50%;background:#EEF7F4;color:#2460A7;display:flex;align-items:center;justify-content:center;font:800 20px/1 "Plus Jakarta Sans",sans-serif}
+.rv-feature .rv-wrap{min-width:0;margin:0}
+.rv-feature .rev-grid{margin:0!important;padding:0!important}
+@media (min-width:900px){
+  .rv-feature{grid-template-columns:minmax(0,360px) minmax(0,1fr);align-items:stretch}
+  .rv-photo{min-height:0}
+  .hca-rev .rv-feature .rev-grid{grid-auto-columns:calc((100% - 24px)/2)!important}
+}
+main>.band.areas{background:#EEF7F4!important}
+.hca-rev .rating-card{box-shadow:none!important;border:1px solid #D3E8E1!important;background:#fff!important}
+.hca-rev .rev-av{background:#fff!important;box-shadow:0 0 0 3px #0E7C72!important;border:3px solid #fff!important;width:52px;height:52px}
+.hca-rev .rev-grid{grid-auto-columns:calc((100% - 48px)/3)}
+@media (max-width:999px){.hca-rev .rev-grid{grid-auto-columns:calc((100% - 24px)/2)}}
+@media (max-width:640px){.hca-rev .rev-grid{grid-auto-columns:86%}}

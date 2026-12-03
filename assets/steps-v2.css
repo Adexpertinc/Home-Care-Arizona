@@ -1,0 +1,21 @@
+/* Getting started: heading left, numbered vertical timeline right */
+main>.band.process{background:#fff}
+@media (min-width:900px){
+  .process>.wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center}
+  .process .sec-head.center{text-align:left;margin:0;max-width:none}
+  .process .sec-head .eyebrow{justify-content:flex-start}
+}
+.process .steps{display:flex!important;flex-direction:column;gap:0!important;counter-reset:none;position:relative}
+.process .steps::before{display:none!important}
+.process .step{display:grid!important;grid-template-columns:64px 1fr;column-gap:22px;align-items:start;text-align:left!important;
+  padding:22px 0 26px!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;transform:none!important;position:relative}
+.process .step+.step{border-top:1px solid #E6EDF5!important}
+.process .step-ico{grid-row:1/span 2;width:64px!important;height:64px!important;margin:0!important;border-radius:18px!important;background:#2460A7!important;box-shadow:none!important}
+.process .step-ico svg{display:none}
+.process .step-n{position:static!important;display:grid!important;place-items:center;width:100%!important;height:100%!important;background:none!important;box-shadow:none!important;
+  color:#fff!important;font:800 26px/1 "Plus Jakarta Sans",sans-serif!important}
+.process .step:nth-child(2) .step-ico{background:#0E7C72!important}
+.process .step:nth-child(3) .step-ico{background:#0B2545!important}
+.process .step h3{margin:6px 0 6px;font-size:22px!important}
+.process .step p{grid-column:2;margin:0;font-size:18px!important;line-height:1.6!important;color:#33414F!important}
+.process .step:hover h3{color:#2460A7}

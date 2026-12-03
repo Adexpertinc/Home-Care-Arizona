@@ -1,0 +1,18 @@
+/* Site-wide mega menu (Services), following the client's "Clear Trust" mockup.
+   Brand colors and fonts unchanged. Design only. */
+.sub-mega .ico svg{stroke:var(--color-primary)}
+.sub-mega .ico svg path{fill:color-mix(in srgb,var(--color-primary) 16%,white)}
+/* ---------- Mega menu: white two-column panel ---------- */
+@media (min-width:1060px){
+  .sub-mega{width:min(760px,calc(100vw - 40px));background:#fff;padding:14px;border:1px solid #e3e8ef;box-shadow:0 24px 48px -20px rgba(11,37,69,.28)}
+  .sub-mega ul{grid-template-columns:1fr 1fr;gap:2px 8px}
+  .sub-mega a{flex-direction:row;align-items:flex-start;text-align:left;gap:14px;padding:12px 14px;border-radius:10px;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto}
+  .sub-mega a:hover,.sub-mega a:focus-visible{background:var(--color-light)}
+  .sub-mega .ico{grid-row:1/span 2;width:48px;height:48px;background:none;display:grid;place-items:center}
+  .sub-mega a:hover .ico{background:none}
+  .sub-mega .ico svg{width:40px;height:40px;stroke-width:1.6}
+  .sub-mega strong{align-self:end;color:var(--color-dark)}
+  .sub-mega small{max-width:none;color:#5b6472}
+  .sub-mega a:hover strong{color:var(--color-primary)}
+}
+

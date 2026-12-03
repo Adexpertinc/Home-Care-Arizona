@@ -1,0 +1,14 @@
+/* Site-wide typography: bolder titles (same font, Plus Jakarta Sans) and no title longer than 3 lines. */
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:800;font-display:swap;src:url("/fonts/plus-jakarta-sans-800.woff2") format("woff2")}
+h1,h2,h3{font-weight:800;letter-spacing:-.01em}
+
+/* wider title columns so no title runs past 3 lines */
+.hero h1{max-width:24ch}
+.hero-plain h1{max-width:26ch}
+@media (min-width:1024px){.hero-photo .hero-in>h1{max-width:820px}}
+.sec-head{max-width:880px}
+@media (max-width:480px){
+  .hero .wrap.hero-in{padding-left:16px;padding-right:16px}
+  .hero h1{letter-spacing:-.025em;max-width:none}
+  .h1-pre{letter-spacing:.06em}
+}

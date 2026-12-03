@@ -1,0 +1,31 @@
+/* Homepage refresh preview: calmer type scale, one section rhythm, alternating grounds, compact phone hero.
+   Brand colors and all wording unchanged. Linked on the homepage only for review. */
+
+/* 1. Type scale: semibold, smaller titles; 16px body */
+body{font-size:16px;line-height:1.55}
+main h1,main h2,main h3{font-weight:700;letter-spacing:-.01em}
+main h2{font-size:clamp(24px,2.6vw,30px);line-height:1.2}
+main h3{font-size:clamp(18px,1.6vw,20px);line-height:1.3}
+.hero-home h1{font-size:clamp(30px,4.2vw,50px);line-height:1.1}
+.sec-intro{font-size:16px}
+
+/* 2. One section rhythm */
+main>.band,main>.cta{padding-top:clamp(56px,6vw,72px);padding-bottom:clamp(56px,6vw,72px)}
+.sec-head{margin-bottom:32px}
+
+/* 3. Alternating grounds: white / Light Background */
+main>.band:nth-of-type(odd){background:#fff}
+main>.band:nth-of-type(even){background:#F3F7FB}
+
+/* 5. One card style */
+.card,.rev-grid blockquote,.rating-card,.faq-list details,.step{border-radius:14px}
+.card,.rev-grid blockquote,.faq-list details{border:1px solid color-mix(in srgb,#0B2545 10%,white);box-shadow:0 6px 18px -12px rgba(11,37,69,.25)}
+
+/* 4. Phone hero: buttons side by side, rating as a card; trust points as a 2x2 grid */
+@media (max-width:599px){
+  .hero-home .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .hero-home .btns .btn{min-height:50px;padding:0 10px;font-size:15px}
+  .hero-home .hero-rating{margin-top:16px;padding:12px 14px;border:1px solid rgba(255,255,255,.22);border-radius:14px;background:rgba(255,255,255,.08)}
+  .trust ul{display:grid!important;grid-template-columns:1fr 1fr;gap:10px;padding:16px}
+  .trust li{padding:12px;border:1px solid color-mix(in srgb,#0B2545 10%,white);border-radius:12px;background:#fff;font-size:14px;line-height:1.3;align-items:flex-start}
+}

@@ -1,0 +1,34 @@
+/* Service cards: inset photo, title, text, divider, "Learn more" row */
+.card-grid.with-pics>.card{background:#fff!important;border:1px solid #DCE6F1!important;border-radius:22px!important;padding:12px!important;box-shadow:none!important;display:flex!important;flex-direction:column;overflow:visible!important;transition:border-color .25s,transform .25s,box-shadow .25s}
+.card-grid.with-pics>.card:hover{border-color:#A9C4E4!important;transform:translateY(-4px);box-shadow:0 22px 40px -28px rgba(11,37,69,.45)!important}
+.card-grid.with-pics .card-pic{border-radius:16px;overflow:hidden;display:block;aspect-ratio:4/3}
+.card-grid.with-pics .card-pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card-grid.with-pics>.card:hover .card-pic img{transform:scale(1.05)}
+.card-grid.with-pics .card-body{display:flex;flex-direction:column;flex:1;padding:34px 10px 4px!important;position:relative}
+.card-grid.with-pics .card-body .svc-ico{top:-30px!important;left:12px!important}
+.card-grid.with-pics .card-body p{flex:1}
+.card-grid.with-pics .more{display:flex!important;align-items:center;justify-content:space-between;margin-top:16px;padding-top:14px;border-top:1px solid #E3EBF4;color:#0B2545!important;font:700 17px/1.3 "Plus Jakarta Sans",sans-serif!important}
+.card-grid.with-pics .more svg{width:22px;height:22px;color:#2460A7;stroke:#2460A7;transition:transform .25s}
+.card-grid.with-pics>.card:hover .more svg{transform:translateX(5px)}
+/* Scrolling strip of service names with small photos */
+.mq-strip{background:#fff;border-top:1px solid #E3EBF4;border-bottom:1px solid #E3EBF4;overflow:hidden;padding:18px 0}
+.mq-track{display:flex;width:max-content;animation:mq 60s linear infinite}
+.mq-strip:hover .mq-track{animation-play-state:paused}
+.mq-track ul{display:flex;align-items:center;gap:36px;margin:0;padding:0 18px;list-style:none}
+.mq-track li{display:flex;align-items:center;gap:36px;white-space:nowrap}
+.mq-track span{font:800 clamp(24px,2.6vw,36px)/1.1 "Plus Jakarta Sans",sans-serif;color:#0B2545}
+.mq-track li:nth-child(even) span{color:#2460A7}
+.mq-track img{width:96px;height:60px;object-fit:cover;border-radius:12px}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.mq-track{animation:none}}
+/* service photos: square sources, keep heads visible */
+.card-grid.with-pics .card-pic{aspect-ratio:1/1!important}
+.card-grid.with-pics .card-pic img{object-position:50% 25%!important}
+/* full photo, shorter box: whole image shown (contain) over a soft blurred copy */
+.card-grid.with-pics .card-pic{aspect-ratio:4/3!important;position:relative;background:#E6EEF8}
+.card-grid.with-pics .card-pic::before{content:"";position:absolute;inset:-20px;background:var(--bg) center/cover;filter:blur(18px) saturate(1.1);opacity:.55}
+.card-grid.with-pics .card-pic img{position:relative;object-fit:contain!important;object-position:center!important}
+.card-grid.with-pics>.card:hover .card-pic img{transform:scale(1.03)}
+/* photo fills the box, no blurred sides; anchored to the top so heads are never cut */
+.card-grid.with-pics .card-pic::before{display:none!important}
+.card-grid.with-pics .card-pic img{object-fit:cover!important;object-position:50% 15%!important;width:100%;height:100%}

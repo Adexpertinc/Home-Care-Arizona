@@ -1,0 +1,59 @@
+/* Mega menu: same colorful tiles + animated icon parts as the homepage service icons */
+@keyframes nodL{0%,100%{transform:translateY(0)}20%{transform:translateY(-2.5px) rotate(-8deg)}40%{transform:translateY(0)}}@keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.22)}24%{transform:scale(1)}36%{transform:scale(1.14)}48%{transform:scale(1)}}@keyframes draw{0%{stroke-dashoffset:40}60%,100%{stroke-dashoffset:0}}@keyframes hug{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.82)}}@keyframes twinkle{0%,100%{transform:scale(.6) rotate(0);opacity:.5}50%{transform:scale(1.2) rotate(90deg);opacity:1}}@keyframes slideL{0%,100%{transform:translateX(0)}50%{transform:translateX(3px)}}@keyframes leanR{0%,100%{transform:rotate(0)}50%{transform:rotate(8deg) translateX(1px)}}@keyframes spinP{0%,70%{transform:rotate(0)}100%{transform:rotate(180deg)}}
+.sub-mega .ico{background:linear-gradient(160deg,#FFFFFF 0%,#F2F7FD 100%)!important;border:1px solid #E3ECF6!important;border-radius:14px!important;box-shadow:0 8px 18px -12px rgba(11,37,69,.35)!important}
+.sub-mega .ico svg{stroke:#1E3A5F!important}
+.sub-mega .ico svg *{transform-box:fill-box;transform-origin:center}
+.sub-mega li:nth-child(4n+1) .ico svg [fill="#DCE9F7"]{fill:#BFDBFB}
+.sub-mega li:nth-child(4n+2) .ico svg [fill="#DCE9F7"]{fill:#BDEBDD}
+.sub-mega li:nth-child(4n+3) .ico svg [fill="#DCE9F7"]{fill:#FFD9A8}
+.sub-mega li:nth-child(4n+4) .ico svg [fill="#DCE9F7"]{fill:#F9C9C0}
+.sub-mega .ico svg [fill="#fff"]{fill:#FFD27A}
+.sub-mega li:nth-child(4n+3) .ico svg [fill="#fff"]{fill:#BFDBFB}
+.sub-mega a[href="/senior-home-care/"] .ico svg>:nth-child(1),.sub-mega a[href="/senior-home-care/"] .ico svg>:nth-child(4){animation:nodL 2.8s ease-in-out infinite}
+.sub-mega a[href="/senior-home-care/"] .ico svg>:nth-child(3),.sub-mega a[href="/senior-home-care/"] .ico svg>:nth-child(5){animation:nodL 2.8s ease-in-out 1.1s infinite}
+.sub-mega a[href="/dementia-home-care/"] .ico svg>:nth-child(2){stroke-dasharray:40;animation:draw 3s ease-in-out infinite alternate}
+.sub-mega a[href="/respite-care/"] .ico svg>:last-child{animation:beat 1.8s ease-in-out infinite}
+.sub-mega a[href="/private-duty-home-care/"] .ico svg>:last-child{animation:beat 1.8s ease-in-out infinite}
+.sub-mega a[href="/companion-care/"] .ico svg>:nth-child(4){animation:beat 1.8s ease-in-out infinite}
+.sub-mega a[href="/companion-care/"] .ico svg>:nth-child(1){animation:leanR 3s ease-in-out infinite;transform-origin:50% 100%}
+.sub-mega a[href="/companion-care/"] .ico svg>:nth-child(2){animation:leanR 3s ease-in-out infinite reverse;transform-origin:50% 100%}
+.sub-mega a[href="/personal-care/"] .ico svg>:nth-child(3){animation:hug 2.4s ease-in-out infinite}
+.sub-mega a[href="/personal-care/"] .ico svg>:nth-child(1){animation:nodL 2.4s ease-in-out infinite}
+.sub-mega a[href="/homemaker-services/"] .ico svg>:nth-child(3){animation:twinkle 1.8s ease-in-out infinite}
+.sub-mega a[href="/post-surgery-home-care/"] .ico svg>:nth-child(1){animation:beat 1.8s ease-in-out infinite}
+.sub-mega a[href="/post-surgery-home-care/"] .ico svg>:nth-child(2){animation:spinP 3.6s ease-in-out infinite}
+.sub-mega a[href="/altcs-home-care/"] .ico svg>:nth-child(2){animation:slideL 2s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.sub-mega .ico svg *{animation:none!important}}
+/* ===== Compact mega menu: 3 x 3, hover card with background + shadow ===== */
+.sub-mega{width:min(980px,calc(100vw - 40px))!important;padding:14px!important;border-radius:18px!important;box-shadow:0 30px 60px -24px rgba(11,37,69,.35)!important}
+.sub-mega ul{grid-auto-flow:row!important;grid-template-rows:none!important;grid-template-columns:repeat(3,1fr)!important;gap:6px!important}
+.sub-mega li{border-left:0!important;padding-left:0!important}
+.sub-mega a{grid-template-columns:44px 1fr!important;column-gap:12px!important;padding:10px 12px!important;border-radius:14px!important;border:1px solid transparent;transition:background .2s,box-shadow .2s,transform .2s,border-color .2s}
+.sub-mega a:hover,.sub-mega a:focus-visible{background:linear-gradient(160deg,#F3F7FB,#fff)!important;border-color:#DCE6F1;box-shadow:0 14px 28px -18px rgba(11,37,69,.45);transform:translateY(-2px)}
+.sub-mega .ico{width:44px!important;height:44px!important;border-radius:12px!important}
+.sub-mega .ico svg{width:34px!important;height:34px!important}
+.sub-mega strong{font-size:16.5px!important;line-height:1.25}
+.sub-mega small{font-size:14px!important;line-height:1.35!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sub-mega a:hover strong{color:#2460A7}
+@media (max-width:1099px){.sub-mega ul{grid-template-columns:1fr!important}.sub-mega small{display:none}}
+/* current page in the mega menu = same look as hover */
+.sub-mega a[aria-current="page"]{background:linear-gradient(160deg,#F3F7FB,#fff)!important;border-color:#DCE6F1;box-shadow:0 14px 28px -18px rgba(11,37,69,.45);transform:translateY(-2px)}
+.sub-mega a[aria-current="page"] strong{color:#2460A7}
+.who-ill-card{display:flex;flex-direction:column;gap:14px}
+.who-ill{width:100%;height:auto;display:block;border-radius:18px}
+.who-ill .wi-nod{animation:wiNod 4s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+.who-ill .wi-float,.who-ill .wi-pop1,.who-ill .wi-pop2,.who-ill .wi-steam{animation:wiFloat 3.5s ease-in-out infinite}
+.who-ill .wi-pop2{animation-delay:1.2s}
+.who-ill .wi-beat{animation:wiBeat 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.who-ill .wi-sun,.who-ill .wi-twinkle,.who-ill .wi-twinkle2{animation:wiBeat 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.who-ill .wi-hand{animation:wiSpin 12s linear infinite;transform-origin:110px 75px}
+.who-ill .wi-hand2{animation:wiSpin 60s linear infinite;transform-origin:110px 75px}
+.who-ill .wi-sweep{animation:wiSweep 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 0}
+.who-ill .wi-walk{animation:wiWalk 3s ease-in-out infinite}
+@keyframes wiNod{50%{transform:rotate(-3deg)}}
+@keyframes wiFloat{50%{transform:translateY(-6px)}}
+@keyframes wiBeat{50%{transform:scale(1.1)}}
+@keyframes wiSpin{to{transform:rotate(360deg)}}
+@keyframes wiSweep{50%{transform:rotate(10deg)}}
+@keyframes wiWalk{50%{transform:translateX(6px)}}
+@media (prefers-reduced-motion:reduce){.who-ill *{animation:none!important}}

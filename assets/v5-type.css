@@ -1,0 +1,110 @@
+/* Typography matched to the v5 design (http://127.0.0.1:8781/). Same fonts: Plus Jakarta Sans (headings) + Source Sans 3 (text). */
+@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:800;font-display:swap;src:url("/fonts/plus-jakarta-sans-800.woff2") format("woff2")}
+main h1,.hero h1,.hero-home h1{font-size:clamp(36px,4.6vw,56px);font-weight:800;line-height:1.08;letter-spacing:-.025em}
+main h2{font-size:clamp(28px,3.2vw,38px);font-weight:800;line-height:1.15;letter-spacing:-.02em}
+main h3,main .card h3,main .step h3,main .why-grid h3,main .ct-item h3,main .rich h3{font-size:19px;font-weight:700;line-height:1.3;letter-spacing:0}
+.hero .lead{font-size:19px;line-height:1.7}
+.sec-intro{font-size:18px;line-height:1.6}
+main .card p,main .step p,main .why-grid p{font-size:15.5px;line-height:1.55}
+.rich p,.rich li{font-size:17px;line-height:1.7}
+@media (max-width:480px){.hero .wrap.hero-in{padding-left:16px;padding-right:16px}main h1,.hero h1,.hero-home h1{font-size:32px;max-width:none}}
+@media (max-width:420px){main h1,.hero h1,.hero-home h1{font-size:30px}main h2{font-size:24px}}
+@media (max-width:370px){main h1,.hero h1,.hero-home h1{font-size:28px}main h2{font-size:22px}}
+
+/* Paragraph text in Poppins on every page */
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url("/fonts/poppins-400.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:500;font-display:swap;src:url("/fonts/poppins-500.woff2") format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url("/fonts/poppins-600.woff2") format("woff2")}
+/* Paragraph text: Source Sans 3, 400, 19px / 31.35px, #33414F */
+main p:not(.eyebrow):not(.small):not(.rc-num):not(.stars-pct):not(.rev-stars):not(.h1-pre):not(.hero-rating):not(.ivid-alt){font-family:"Source Sans 3",system-ui,sans-serif;font-style:normal;font-weight:400;font-size:19px;line-height:31.35px;color:#33414F}
+
+/* ===== Services menu: two columns, duotone icons (like the client's reference) ===== */
+@media (min-width:1060px){
+  .sub-mega{width:min(860px,calc(100vw - 40px));background:#fff;padding:18px;border:1px solid #DCE6F1;border-radius:16px;box-shadow:0 24px 50px -22px rgba(11,37,69,.3)}
+  .sub-mega ul{grid-template-columns:1fr 1fr;gap:2px 16px}
+  .sub-mega li:nth-child(n+6){border-left:1px solid #E6EDF5;padding-left:16px}
+  .sub-mega a{display:grid;grid-template-columns:52px 1fr;grid-template-rows:auto auto;column-gap:14px;align-items:start;text-align:left;padding:12px;border-radius:12px}
+  .sub-mega a:hover{background:#F3F7FB}
+  .sub-mega .ico{grid-row:1/span 2;width:52px;height:52px;background:none;display:grid;place-items:center}
+  .sub-mega a:hover .ico{background:none}
+  .sub-mega .ico svg{width:46px;height:46px}
+  .sub-mega strong{font-size:17px;color:#0B2545;align-self:end}
+  .sub-mega small{max-width:none;font-size:14px;color:#4A5B70;line-height:1.4}
+  .sub-mega ul{grid-auto-flow:column;grid-template-rows:repeat(5,auto)}
+}
+/* duotone look for the site's other line icons */
+.icon:not(.duo){color:#1E3A5F}
+.trust .icon,.why-grid .icon,.step-ico .icon,.crf-tabs .icon{stroke:#1E3A5F}
+.icon.duo{stroke:#1E3A5F;stroke-width:2.2}
+/* same paragraph style, readable on dark sections */
+main .hero-photo p:not(.eyebrow):not(.hero-rating),main .hero-video p:not(.eyebrow):not(.hero-rating),main .pfc p:not(.eyebrow),main .cta p:not(.eyebrow){color:rgba(255,255,255,.92)}
+.hero-photo .lead,.hero-video .lead,.pfc p:not(.eyebrow),.cta p:not(.eyebrow){color:rgba(255,255,255,.92)!important}
+
+/* ===== Button colors from the v5 design ===== */
+.btn{border-radius:10px;font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;transition:transform .18s,background-color .18s,color .18s,box-shadow .18s}
+.btn-call,.btn-phone{background:#2460A7!important;color:#fff!important;box-shadow:0 8px 20px rgba(36,96,167,.25)}
+.btn-call:hover,.btn-phone:hover{background:#1D4F8C!important;color:#fff!important;transform:translateY(-2px)}
+.btn-accent{background:#0E7C72!important;color:#fff!important;box-shadow:0 8px 20px rgba(14,124,114,.25)}
+.btn-accent:hover{background:#0B675F!important;color:#fff!important;transform:translateY(-2px)}
+.sticky-call .sc-call{background:#2460A7}
+.sticky-call .sc-quote{background:#0E7C72}
+
+/* ===== Easier reading for older visitors: slightly larger text, bigger targets, more room ===== */
+body{font-size:18px}
+.menu a,.menu-btn{font-size:16.5px}
+.sub-mega strong{font-size:18px}.sub-mega small{font-size:15px}
+.sub a{font-size:16.5px}
+.btn{min-height:56px;font-size:17px;padding-left:26px;padding-right:26px}
+.sec-intro{font-size:19px!important;line-height:1.6}
+main .card p,main .step p,main .why-grid p,main .ct-item p,.svc-grid .card p{font-size:17px!important;line-height:1.6!important}
+main h3,main .card h3,main .step h3,.svc-grid .card h3{font-size:20px}
+.more,.svc-grid .more{font-size:16px}
+.small,.crf .small,.note{font-size:15.5px!important}
+.crf label,.crf legend,.crf-checks legend,.yn legend{font-size:16px}
+.crf-checks legend{font-size:18px}
+.crf .chk{font-size:16.5px}
+.crf input:not([type=checkbox]):not([type=radio]),.crf select{font-size:17px}
+.crf-tabs button{font-size:16px}
+.faq-list summary{font-size:18.5px}
+.faq-a p{font-size:18px!important}
+.ftr,.ftr a,.ftr-list a{font-size:16.5px}
+.trust-v5 .tr-txt{font-size:17.5px}
+main>.band{padding-top:clamp(72px,8vw,112px);padding-bottom:clamp(72px,8vw,112px)}
+main>section.band.crf{padding-top:24px;padding-bottom:16px}
+main>.band.svc-grid{padding-top:96px;padding-bottom:112px}
+.svc-grid .card-body{padding:36px 24px 26px}
+.rev-top>*{min-width:0}
+.rating-card .btn{white-space:normal;height:auto;min-height:56px;text-align:center}
+@media (max-width:420px){.btn{padding-left:18px;padding-right:18px}}
+
+/* one button color family site-wide; white phone icons */
+.vx-btn,.btn-white{background:#2460A7!important;color:#fff!important;box-shadow:0 8px 20px rgba(36,96,167,.25)}
+.vx-btn:hover,.btn-white:hover{background:#1D4F8C!important;color:#fff!important}
+.btn-call svg,.btn-phone svg,.btn-call .icon,.btn-phone .icon,.sc-call svg{stroke:#fff!important;color:#fff!important;fill:none}
+.hdr-icon[href^="tel"] svg{stroke:#2460A7}
+:root{--max-width:1240px}
+/* header: larger, bolder menu and top bar */
+.utility{font-size:15.5px!important}
+.utility span,.utility a{font-size:15.5px!important;font-weight:600!important}
+.utility a{font-weight:800!important}
+@media (min-width:1100px){.mainnav .menu>li>a,.mainnav .menu>li>button{font-size:18px!important;font-weight:700!important}}
+/* ONE h2 size everywhere (user rule) */
+html body main h2{font-size:38px!important;line-height:1.15!important;letter-spacing:-.02em}
+@media (max-width:1023px){html body main h2{font-size:32px!important}}
+@media (max-width:640px){html body main h2{font-size:27px!important;line-height:1.2!important}}
+/* text links: no underline */
+main p a,main li a:not(.btn),main .faq-a a{text-decoration:none!important;border-bottom:0!important;color:#2460A7;font-weight:600}
+main p a:hover,main li a:not(.btn):hover{color:#0E7C72}
+/* equal vertical spacing for every section */
+html body main>section.band[class][class*=band]:not(.crf){padding-top:100px!important;padding-bottom:100px!important}
+html body main>section.band.crf[class]{padding-top:56px!important;padding-bottom:100px!important}
+@media (max-width:767px){html body main>section.band[class][class*=band]:not(.crf){padding-top:64px!important;padding-bottom:64px!important}html body main>section.band.crf[class]{padding-top:40px!important;padding-bottom:64px!important}}
+/* light photo heroes on inner pages: dark readable lead */
+html body .hero-photo:not(.hero-home) .lead,html body .hero-photo:not(.hero-home) .lead p{color:#33414F}
+@media (max-width:640px){html body main h2{font-size:24px!important;line-height:1.22!important}}
+@media (max-width:370px){html body main h2{font-size:22px!important}}
+@media (max-width:640px){html body main h2{font-size:23px!important}}
+@media (max-width:370px){html body main h2{font-size:21px!important}}
+@media (max-width:370px){html body main h1{font-size:25px!important}}
+@media (max-width:370px){html body .hero h1,html body .svc-hero h1{font-size:25px!important;letter-spacing:-.02em}}
+@media (max-width:370px){html body .hero h1,html body .svc-hero h1{font-size:23px!important}}

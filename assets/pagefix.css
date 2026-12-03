@@ -1,0 +1,41 @@
+/* About: What we do = photo left, uncropped 3:4 */
+@media(min-width:900px){
+html body main section.sp-about3.ab-fix[class] > .wrap{display:grid!important;direction:ltr!important;flex-direction:row!important;grid-template-columns:minmax(0,440px) minmax(0,1fr)!important;gap:56px!important;align-items:center!important}
+html body main section.sp-about3.ab-fix[class] > .wrap > .a3-pics{order:-1!important;align-self:center!important}
+}
+html body main section.sp-about3.ab-fix[class] .a3-pics{min-height:0!important;height:auto!important}
+html body main section.sp-about3.ab-fix[class] .a3-pics figure.a3-a{position:relative!important;inset:auto!important;aspect-ratio:3/4!important;width:100%!important;max-width:440px!important;height:auto!important;margin-inline:auto!important;border-radius:24px!important;overflow:hidden!important}
+html body main section.sp-about3.ab-fix[class] .a3-pics img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 50%!important}
+/* Paid family: pay-rate photo left, text right */
+@media(min-width:900px){
+html body main section.sp-steps2.st2-one.pf-fix > .wrap{grid-template-columns:minmax(0,440px) minmax(0,1fr)!important;column-gap:56px!important;align-items:center!important}
+html body main section.sp-steps2.st2-one.pf-fix[class] .st2-grid > .st2-pic.st2-pic.st2-pic{grid-column:1!important;grid-row:1!important}
+html body main section.sp-steps2.st2-one.pf-fix > .wrap > .sec-head{grid-column:2!important;grid-row:1!important}
+}
+html body main section.sp-steps2.st2-one.pf-fix .st2-grid > .st2-pic{aspect-ratio:3/4!important;height:auto!important;min-height:0!important;width:100%;max-width:440px;margin-inline:auto!important;align-self:center}
+html body main section.sp-steps2.st2-one.pf-fix .st2-pic img{object-fit:cover!important;object-position:50% 50%!important}
+/* Paid family: what you need to get started */
+html body section.pfc.pf-tall img.pfc-pic{aspect-ratio:3/4!important;height:auto!important;min-height:0!important;width:100%;max-width:520px;margin-inline:auto!important;align-self:center;object-fit:cover!important;object-position:50% 50%!important;border-radius:24px}
+
+/* steps: small note under the photo fills the space */
+.ps-note{display:none}
+@media(min-width:900px){
+html body .process.pf-note .ps-side{display:grid!important;grid-template-columns:minmax(0,460px);justify-content:center;align-content:center;row-gap:16px}
+html body .process.pf-note .ps-side .ps-tabs{position:absolute}
+html body .process.pf-note .ps-note{display:flex;align-items:center;gap:14px;width:100%;max-width:460px;background:#fff;border:1px solid #DCE6F2;border-radius:18px;padding:12px 16px;box-shadow:0 8px 20px rgba(11,37,69,.07)}
+html body .process.pf-note .ps-note img{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex:none}
+html body .process.pf-note .ps-note p{margin:0;font-size:17px;line-height:1.4;color:#1E3A5F}
+html body .process.pf-note .ps-note a{color:#2460A7;font-weight:700;white-space:nowrap}
+}
+/* FAQ: topic tabs carousel on mobile */
+@media(max-width:899px){
+html body main section.faq-hub .fh-grid{grid-template-columns:minmax(0,1fr)!important;gap:14px!important}
+html body main section.faq-hub .fh-side{display:contents!important}
+html body main section.faq-hub .fh-nav{position:sticky!important;top:var(--fh-top,64px)!important;z-index:30;display:flex!important;flex-direction:row!important;flex-wrap:nowrap;gap:8px!important;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;scrollbar-width:none;margin:0 -16px;padding:10px 16px!important;background:#fff!important;border:0!important;border-bottom:1px solid #E1E9F3!important;border-radius:0!important;box-shadow:0 6px 14px -10px rgba(11,37,69,.25)}
+html body main section.faq-hub .fh-nav::-webkit-scrollbar{display:none}
+html body main section.faq-hub .fh-nav a{flex:none;scroll-snap-align:center;white-space:nowrap;min-height:44px;display:inline-flex!important;align-items:center;padding:8px 16px!important;border:1px solid #DCE6F2;border-radius:999px!important;font-size:16px;background:#F7FAFD}
+html body main section.faq-hub .fh-nav a.is-on{background:#2460A7!important;border-color:#2460A7;color:#fff!important}
+html body main section.faq-hub .fh-group{scroll-margin-top:calc(var(--fh-top,64px) + 72px)!important}
+}
+/* FAQ mobile: topic strip must not overlap the first group */
+@media(max-width:899px){html body main section.faq-hub .fh-body{margin-top:14px!important}html body main section.faq-hub .fh-group{scroll-margin-top:calc(var(--fh-top,68px) + 84px)!important}}

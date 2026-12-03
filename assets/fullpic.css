@@ -1,0 +1,15 @@
+
+/* frames take the photo's own 3:4 shape: photo fills full width and height, nothing cropped, no blur bands */
+html body .process .ps-stage{aspect-ratio:3/4!important;height:auto!important;min-height:0!important;align-self:center;width:100%;max-width:460px;margin-inline:auto}
+html body .process .ps-stage .ps-media{height:100%!important;min-height:0!important;width:100%}
+html body .process .ps-media::before,html body .process .ps-media::after{display:none!important}
+html body .process .ps-media img{object-fit:cover!important;object-position:50% 50%!important}
+html body section.sp-rows .nr-center{aspect-ratio:3/4!important;height:auto!important;min-height:0!important;align-self:center!important;width:100%;max-width:440px;margin-inline:auto;overflow:hidden;border-radius:24px!important;box-shadow:0 18px 40px rgba(11,37,69,.14)}
+html body section.sp-rows .nr-center::before{display:none!important}
+html body section.sp-rows .nr-center img{object-fit:cover!important;object-position:50% 50%!important;border-radius:0!important;box-shadow:none!important}
+@media(min-width:900px){
+html body .process .ps-copy .sec-head{margin-bottom:16px!important}
+html body .process .ps-copy .steps{gap:10px!important}
+html body .process .ps-copy .step{padding-top:10px!important;padding-bottom:12px!important}
+html body .process .ps-grid{align-items:center!important}
+}
