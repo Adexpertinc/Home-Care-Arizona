@@ -28,8 +28,24 @@
 		X-Content-Type-Options "nosniff"
 		Referrer-Policy "strict-origin-when-cross-origin"
 		Content-Security-Policy "default-src 'self'; img-src 'self' data: https: *; style-src 'self' 'unsafe-inline' https: *; script-src 'self' 'unsafe-inline' https: *; font-src 'self' data: https: *; connect-src 'self' https: *; media-src 'self' https: *; object-src 'none'; frame-src 'self' https: *;"
+		Strict-Transport-Security "max-age=31536000"
 		-Server
 	}
+
+	# Caching: hashed build assets never change, so cache them for a year. Images/fonts/video
+	# change rarely, so 30 days. Everything else (HTML pages) gets a short, revalidated cache
+	# so content edits show up right away. Added 2026-12-09.
+	@immutable_assets path /_astro/*
+	header @immutable_assets Cache-Control "public, max-age=31536000, immutable"
+
+	@media_assets path *.jpg *.jpeg *.png *.webp *.avif *.gif *.svg *.ico *.woff *.woff2 *.ttf *.otf *.mp4 *.webm *.mp3
+	header @media_assets Cache-Control "public, max-age=2592000"
+
+	@short_cache {
+		not path /_astro/*
+		not path *.jpg *.jpeg *.png *.webp *.avif *.gif *.svg *.ico *.woff *.woff2 *.ttf *.otf *.mp4 *.webm *.mp3
+	}
+	header @short_cache Cache-Control "public, max-age=0, must-revalidate"
 
 	# Railway's own address sends visitors to the main domain (health check excluded). Added 2026-12-08.
 	@railwayhost {
