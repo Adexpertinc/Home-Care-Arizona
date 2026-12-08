@@ -1,0 +1,430 @@
+# Home Care Arizona: Railway (Railpack) static site server.
+# Same as Railpack's default Caddyfile template, plus 301 redirects for every old WordPress URL
+# (from the Netlify _redirects file and the old meta-refresh pages). Added by Claude for AdExpert, 2026-12-08.
+{
+	admin off
+	persist_config off
+	auto_https off
+
+	log {
+		format json
+	}
+
+	servers {
+		trusted_proxies static private_ranges
+	}
+}
+
+:{$PORT:80} {
+	log {
+		format json
+	}
+
+	respond /health 200
+
+	# Security headers
+	header {
+		X-XSS-Protection "1; mode=block"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Content-Security-Policy "default-src 'self'; img-src 'self' data: https: *; style-src 'self' 'unsafe-inline' https: *; script-src 'self' 'unsafe-inline' https: *; font-src 'self' data: https: *; connect-src 'self' https: *; media-src 'self' https: *; object-src 'none'; frame-src 'self' https: *;"
+		-Server
+	}
+
+	# 301 redirects for old WordPress URLs
+	redir /contact-us /contact/ 301
+	redir /contact-us/ /contact/ 301
+	redir /about-us /about/ 301
+	redir /about-us/ /about/ 301
+	redir /about-us/careers /careers/ 301
+	redir /about-us/careers/ /careers/ 301
+	redir /companionship-care /companion-care/ 301
+	redir /companionship-care/ /companion-care/ 301
+	redir /personal-care-services /personal-care/ 301
+	redir /personal-care-services/ /personal-care/ 301
+	redir /senior-home-care-in-arizona /senior-home-care/ 301
+	redir /senior-home-care-in-arizona/ /senior-home-care/ 301
+	redir /private-care /private-duty-home-care/ 301
+	redir /private-care/ /private-duty-home-care/ 301
+	redir /dementia-home-care-in-arizona /dementia-home-care/ 301
+	redir /dementia-home-care-in-arizona/ /dementia-home-care/ 301
+	redir /non-medical-adult-home-care-in-arizona / 301
+	redir /non-medical-adult-home-care-in-arizona/ / 301
+	redir /about-us/locations-served /areas/ 301
+	redir /about-us/locations-served/ /areas/ 301
+	redir /tag/altcs-coverage /altcs-home-care/ 301
+	redir /tag/altcs-coverage/ /altcs-home-care/ 301
+	redir /post-surgery-home-care-in-arizona /post-surgery-home-care/ 301
+	redir /post-surgery-home-care-in-arizona/ /post-surgery-home-care/ 301
+	redir /respite-care-for-family-caregivers-in-arizona /respite-care/ 301
+	redir /respite-care-for-family-caregivers-in-arizona/ /respite-care/ 301
+	redir /tag/phoenix-az / 301
+	redir /tag/phoenix-az/ / 301
+	redir /family-member-direct-care-worker-arizona /paid-family-caregiver/ 301
+	redir /family-member-direct-care-worker-arizona/ /paid-family-caregiver/ 301
+	redir /our-team /about/ 301
+	redir /our-team/ /about/ 301
+	redir /tag/altcs-program /altcs-home-care/ 301
+	redir /tag/altcs-program/ /altcs-home-care/ 301
+	redir /respite-care-phoenix /respite-care/ 301
+	redir /respite-care-phoenix/ /respite-care/ 301
+	redir /home-community-based-services-arizona /altcs-home-care/ 301
+	redir /home-community-based-services-arizona/ /altcs-home-care/ 301
+	redir /altcs-pay-family-caregivers-arizona /paid-family-caregiver/ 301
+	redir /altcs-pay-family-caregivers-arizona/ /paid-family-caregiver/ 301
+	redir /non-medical-personal-care-at-home /personal-care/ 301
+	redir /non-medical-personal-care-at-home/ /personal-care/ 301
+	redir /beta-home / 301
+	redir /beta-home/ / 301
+	redir /form-tester /contact/ 301
+	redir /form-tester/ /contact/ 301
+	redir /portfolio-4-wide-columns / 301
+	redir /portfolio-4-wide-columns/ / 301
+	redir /blog/page /blog/ 301
+	redir /blog/page/* /blog/ 301
+	redir /feed /blog/ 301
+	redir /feed/ /blog/ 301
+	redir /comments/feed /blog/ 301
+	redir /comments/feed/ /blog/ 301
+	redir /10-meaningful-ways-to-celebrate-caregiver-appreciation-month /blog/10-meaningful-ways-to-celebrate-caregiver-appreciation-month/ 301
+	redir /10-meaningful-ways-to-celebrate-caregiver-appreciation-month/ /blog/10-meaningful-ways-to-celebrate-caregiver-appreciation-month/ 301
+	redir /5-daily-activities-that-boost-senior-independence-in-phoenix /blog/5-daily-activities-that-boost-senior-independence-in-phoenix/ 301
+	redir /5-daily-activities-that-boost-senior-independence-in-phoenix/ /blog/5-daily-activities-that-boost-senior-independence-in-phoenix/ 301
+	redir /5-holiday-activities-dcws-can-do-with-clients /blog/5-holiday-activities-dcws-can-do-with-clients/ 301
+	redir /5-holiday-activities-dcws-can-do-with-clients/ /blog/5-holiday-activities-dcws-can-do-with-clients/ 301
+	redir /adjusting-to-having-in-home-caregivers-for-seniors /blog/adjusting-to-having-in-home-caregivers-for-seniors/ 301
+	redir /adjusting-to-having-in-home-caregivers-for-seniors/ /blog/adjusting-to-having-in-home-caregivers-for-seniors/ 301
+	redir /aging-parent-lives-alone-long-distance-caregiving /blog/aging-parent-lives-alone-long-distance-caregiving/ 301
+	redir /aging-parent-lives-alone-long-distance-caregiving/ /blog/aging-parent-lives-alone-long-distance-caregiving/ 301
+	redir /ahcccs-altcs-assessment-changes /blog/ahcccs-altcs-assessment-changes/ 301
+	redir /ahcccs-altcs-assessment-changes/ /blog/ahcccs-altcs-assessment-changes/ 301
+	redir /altcs-direct-care-changes-2026 /blog/altcs-direct-care-changes-2026/ 301
+	redir /altcs-direct-care-changes-2026/ /blog/altcs-direct-care-changes-2026/ 301
+	redir /arizona-direct-care-worker-training-requirements /blog/arizona-direct-care-worker-training-requirements/ 301
+	redir /arizona-direct-care-worker-training-requirements/ /blog/arizona-direct-care-worker-training-requirements/ 301
+	redir /arizona-family-caregiver-resources /blog/arizona-family-caregiver-resources/ 301
+	redir /arizona-family-caregiver-resources/ /blog/arizona-family-caregiver-resources/ 301
+	redir /arizona-heat-illness-cases-home-care /blog/arizona-heat-illness-cases-home-care/ 301
+	redir /arizona-heat-illness-cases-home-care/ /blog/arizona-heat-illness-cases-home-care/ 301
+	redir /arizona-heat-warning-protect-older-adults-at-home /blog/arizona-heat-warning-protect-older-adults-at-home/ 301
+	redir /arizona-heat-warning-protect-older-adults-at-home/ /blog/arizona-heat-warning-protect-older-adults-at-home/ 301
+	redir /arizona-home-care-planning-how-families-can-prepare-for-rising-costs /blog/arizona-home-care-planning-how-families-can-prepare-for-rising-costs/ 301
+	redir /arizona-home-care-planning-how-families-can-prepare-for-rising-costs/ /blog/arizona-home-care-planning-how-families-can-prepare-for-rising-costs/ 301
+	redir /balancing-work-and-caring-for-a-loved-one /blog/balancing-work-and-caring-for-a-loved-one/ 301
+	redir /balancing-work-and-caring-for-a-loved-one/ /blog/balancing-work-and-caring-for-a-loved-one/ 301
+	redir /benefits-of-personal-care-services-at-home-in-peoria /blog/benefits-of-personal-care-services-at-home-in-peoria/ 301
+	redir /benefits-of-personal-care-services-at-home-in-peoria/ /blog/benefits-of-personal-care-services-at-home-in-peoria/ 301
+	redir /benefits-of-reading-for-seniors /blog/benefits-of-reading-for-seniors/ 301
+	redir /benefits-of-reading-for-seniors/ /blog/benefits-of-reading-for-seniors/ 301
+	redir /brain-activities-for-seniors /blog/brain-activities-for-seniors/ 301
+	redir /brain-activities-for-seniors/ /blog/brain-activities-for-seniors/ 301
+	redir /caregiver-break-without-guilt /blog/caregiver-break-without-guilt/ 301
+	redir /caregiver-break-without-guilt/ /blog/caregiver-break-without-guilt/ 301
+	redir /caregiver-support-groups-across-arizona /blog/caregiver-support-groups-across-arizona/ 301
+	redir /caregiver-support-groups-across-arizona/ /blog/caregiver-support-groups-across-arizona/ 301
+	redir /caregiver-support-groupsAcross-arizona /blog/caregiver-support-groups-across-arizona/ 301
+	redir /caregiver-support-groupsAcross-arizona/ /blog/caregiver-support-groups-across-arizona/ 301
+	redir /celebrating-caregiver-appreciation-day /blog/celebrating-caregiver-appreciation-day/ 301
+	redir /celebrating-caregiver-appreciation-day/ /blog/celebrating-caregiver-appreciation-day/ 301
+	redir /celebrating-christmas-with-your-elderly-loved-one /blog/celebrating-christmas-with-your-elderly-loved-one/ 301
+	redir /celebrating-christmas-with-your-elderly-loved-one/ /blog/celebrating-christmas-with-your-elderly-loved-one/ 301
+	redir /celebrating-new-years-with-your-elderly-loved-one /blog/celebrating-new-years-with-your-elderly-loved-one/ 301
+	redir /celebrating-new-years-with-your-elderly-loved-one/ /blog/celebrating-new-years-with-your-elderly-loved-one/ 301
+	redir /cognitive-activities-for-your-elderly-loved-ones /blog/cognitive-activities-for-your-elderly-loved-ones/ 301
+	redir /cognitive-activities-for-your-elderly-loved-ones/ /blog/cognitive-activities-for-your-elderly-loved-ones/ 301
+	redir /companion-care-vs-personal-care /blog/companion-care-vs-personal-care/ 301
+	redir /companion-care-vs-personal-care/ /blog/companion-care-vs-personal-care/ 301
+	redir /creating-a-safe-and-comfortable-home-for-the-elderly /blog/creating-a-safe-and-comfortable-home-for-the-elderly/ 301
+	redir /creating-a-safe-and-comfortable-home-for-the-elderly/ /blog/creating-a-safe-and-comfortable-home-for-the-elderly/ 301
+	redir /daily-routines-loved-one-at-home /blog/daily-routines-loved-one-at-home/ 301
+	redir /daily-routines-loved-one-at-home/ /blog/daily-routines-loved-one-at-home/ 301
+	redir /daily-routines-that-help-clients-thrive-at-home /blog/daily-routines-that-help-clients-thrive-at-home/ 301
+	redir /daily-routines-that-help-clients-thrive-at-home/ /blog/daily-routines-that-help-clients-thrive-at-home/ 301
+	redir /day-trips-for-seniors-in-arizona /blog/day-trips-for-seniors-in-arizona/ 301
+	redir /day-trips-for-seniors-in-arizona/ /blog/day-trips-for-seniors-in-arizona/ 301
+	redir /dementia-friendly-home-safety /blog/dementia-friendly-home-safety/ 301
+	redir /dementia-friendly-home-safety/ /blog/dementia-friendly-home-safety/ 301
+	redir /differences-between-a-home-caregiver-and-a-home-health-aide /blog/differences-between-a-home-caregiver-and-a-home-health-aide/ 301
+	redir /differences-between-a-home-caregiver-and-a-home-health-aide/ /blog/differences-between-a-home-caregiver-and-a-home-health-aide/ 301
+	redir /early-signs-of-dementia-you-shouldnt-ignore /blog/early-signs-of-dementia-you-shouldnt-ignore/ 301
+	redir /early-signs-of-dementia-you-shouldnt-ignore/ /blog/early-signs-of-dementia-you-shouldnt-ignore/ 301
+	redir /easy-earth-day-activities-for-seniors /blog/easy-earth-day-activities-for-seniors/ 301
+	redir /easy-earth-day-activities-for-seniors/ /blog/easy-earth-day-activities-for-seniors/ 301
+	redir /easy-ways-for-caregivers-to-stay-active /blog/easy-ways-for-caregivers-to-stay-active/ 301
+	redir /easy-ways-for-caregivers-to-stay-active/ /blog/easy-ways-for-caregivers-to-stay-active/ 301
+	redir /easy-ways-for-seniors-to-reduce-stress /blog/easy-ways-for-seniors-to-reduce-stress/ 301
+	redir /easy-ways-for-seniors-to-reduce-stress/ /blog/easy-ways-for-seniors-to-reduce-stress/ 301
+	redir /following-through-with-your-new-years-resolutions /blog/following-through-with-your-new-years-resolutions/ 301
+	redir /following-through-with-your-new-years-resolutions/ /blog/following-through-with-your-new-years-resolutions/ 301
+	redir /great-exercise-regimens-for-seniors /blog/great-exercise-regimens-for-seniors/ 301
+	redir /great-exercise-regimens-for-seniors/ /blog/great-exercise-regimens-for-seniors/ 301
+	redir /have-a-safe-and-fun-halloween-with-seniors /blog/have-a-safe-and-fun-halloween-with-seniors/ 301
+	redir /have-a-safe-and-fun-halloween-with-seniors/ /blog/have-a-safe-and-fun-halloween-with-seniors/ 301
+	redir /healthy-but-filling-breakfasts-for-busy-caregivers /blog/healthy-but-filling-breakfasts-for-busy-caregivers/ 301
+	redir /healthy-but-filling-breakfasts-for-busy-caregivers/ /blog/healthy-but-filling-breakfasts-for-busy-caregivers/ 301
+	redir /healthy-cold-weather-meals-for-seniors /blog/healthy-cold-weather-meals-for-seniors/ 301
+	redir /healthy-cold-weather-meals-for-seniors/ /blog/healthy-cold-weather-meals-for-seniors/ 301
+	redir /helping-a-family-member-stay-independent-at-home /blog/helping-a-family-member-stay-independent-at-home/ 301
+	redir /helping-a-family-member-stay-independent-at-home/ /blog/helping-a-family-member-stay-independent-at-home/ 301
+	redir /hobbies-for-seniors-this-winter /blog/hobbies-for-seniors-this-winter/ 301
+	redir /hobbies-for-seniors-this-winter/ /blog/hobbies-for-seniors-this-winter/ 301
+	redir /home-care-powered-by-auaf-announces-non-medical-home-care-in-arizona /blog/home-care-powered-by-auaf-announces-non-medical-home-care-in-arizona/ 301
+	redir /home-care-powered-by-auaf-announces-non-medical-home-care-in-arizona/ /blog/home-care-powered-by-auaf-announces-non-medical-home-care-in-arizona/ 301
+	redir /home-care-services-covered-by-medicaid /blog/home-care-services-covered-by-medicaid/ 301
+	redir /home-care-services-covered-by-medicaid/ /blog/home-care-services-covered-by-medicaid/ 301
+	redir /how-altcs-can-help-pay-for-non-medical-home-care-in-arizona /blog/how-altcs-can-help-pay-for-non-medical-home-care-in-arizona/ 301
+	redir /how-altcs-can-help-pay-for-non-medical-home-care-in-arizona/ /blog/how-altcs-can-help-pay-for-non-medical-home-care-in-arizona/ 301
+	redir /how-daily-living-assistance-can-enhance-quality-of-life /blog/how-daily-living-assistance-can-enhance-quality-of-life/ 301
+	redir /how-daily-living-assistance-can-enhance-quality-of-life/ /blog/how-daily-living-assistance-can-enhance-quality-of-life/ 301
+	redir /how-direct-care-workers-support-families-in-need /blog/how-direct-care-workers-support-families-in-need/ 301
+	redir /how-direct-care-workers-support-families-in-need/ /blog/how-direct-care-workers-support-families-in-need/ 301
+	redir /how-do-home-care-services-help-you-age-in-place /blog/how-do-home-care-services-help-you-age-in-place/ 301
+	redir /how-do-home-care-services-help-you-age-in-place/ /blog/how-do-home-care-services-help-you-age-in-place/ 301
+	redir /how-do-i-become-a-caregiver /blog/how-do-i-become-a-caregiver/ 301
+	redir /how-do-i-become-a-caregiver/ /blog/how-do-i-become-a-caregiver/ 301
+	redir /how-do-i-know-when-my-loved-one-needs-a-caregiver /blog/how-do-i-know-when-my-loved-one-needs-a-caregiver/ 301
+	redir /how-do-i-know-when-my-loved-one-needs-a-caregiver/ /blog/how-do-i-know-when-my-loved-one-needs-a-caregiver/ 301
+	redir /how-do-you-hire-a-direct-care-worker /blog/how-do-you-hire-a-direct-care-worker/ 301
+	redir /how-do-you-hire-a-direct-care-worker/ /blog/how-do-you-hire-a-direct-care-worker/ 301
+	redir /how-home-care-enhances-quality-of-life-at-every-age /blog/how-home-care-enhances-quality-of-life-at-every-age/ 301
+	redir /how-home-care-enhances-quality-of-life-at-every-age/ /blog/how-home-care-enhances-quality-of-life-at-every-age/ 301
+	redir /how-home-care-helps-prevent-post-holiday-depression /blog/how-home-care-helps-prevent-post-holiday-depression/ 301
+	redir /how-home-care-helps-prevent-post-holiday-depression/ /blog/how-home-care-helps-prevent-post-holiday-depression/ 301
+	redir /how-home-care-improves-the-holidays-for-families /blog/how-home-care-improves-the-holidays-for-families/ 301
+	redir /how-home-care-improves-the-holidays-for-families/ /blog/how-home-care-improves-the-holidays-for-families/ 301
+	redir /how-home-care-services-can-offer-peace-of-mind /blog/how-home-care-services-can-offer-peace-of-mind/ 301
+	redir /how-home-care-services-can-offer-peace-of-mind/ /blog/how-home-care-services-can-offer-peace-of-mind/ 301
+	redir /how-home-care-supports-adults-with-disabilities /blog/how-home-care-supports-adults-with-disabilities/ 301
+	redir /how-home-care-supports-adults-with-disabilities/ /blog/how-home-care-supports-adults-with-disabilities/ 301
+	redir /how-home-care-supports-independence-in-later-life /blog/how-home-care-supports-independence-in-later-life/ 301
+	redir /how-home-care-supports-independence-in-later-life/ /blog/how-home-care-supports-independence-in-later-life/ 301
+	redir /how-in-home-care-helps-with-post-surgery-recovery /blog/how-in-home-care-helps-with-post-surgery-recovery/ 301
+	redir /how-in-home-care-helps-with-post-surgery-recovery/ /blog/how-in-home-care-helps-with-post-surgery-recovery/ 301
+	redir /how-meal-prep-helps-seniors-maintain-a-healthy-diet /blog/how-meal-prep-helps-seniors-maintain-a-healthy-diet/ 301
+	redir /how-meal-prep-helps-seniors-maintain-a-healthy-diet/ /blog/how-meal-prep-helps-seniors-maintain-a-healthy-diet/ 301
+	redir /how-much-do-direct-care-workers-get-paid-in-arizona /blog/how-much-do-direct-care-workers-get-paid-in-arizona/ 301
+	redir /how-much-do-direct-care-workers-get-paid-in-arizona/ /blog/how-much-do-direct-care-workers-get-paid-in-arizona/ 301
+	redir /how-technology-can-improve-senior-living /blog/how-technology-can-improve-senior-living/ 301
+	redir /how-technology-can-improve-senior-living/ /blog/how-technology-can-improve-senior-living/ 301
+	redir /how-to-avoid-caregiver-burnout /blog/how-to-avoid-caregiver-burnout/ 301
+	redir /how-to-avoid-caregiver-burnout/ /blog/how-to-avoid-caregiver-burnout/ 301
+	redir /how-to-fight-springtime-allergies /blog/how-to-fight-springtime-allergies/ 301
+	redir /how-to-fight-springtime-allergies/ /blog/how-to-fight-springtime-allergies/ 301
+	redir /how-to-make-your-outdoor-space-senior-friendly /blog/how-to-make-your-outdoor-space-senior-friendly/ 301
+	redir /how-to-make-your-outdoor-space-senior-friendly/ /blog/how-to-make-your-outdoor-space-senior-friendly/ 301
+	redir /how-to-succeed-as-a-direct-care-worker /blog/how-to-succeed-as-a-direct-care-worker/ 301
+	redir /how-to-succeed-as-a-direct-care-worker/ /blog/how-to-succeed-as-a-direct-care-worker/ 301
+	redir /how-to-talk-about-home-care-during-the-holidays /blog/how-to-talk-about-home-care-during-the-holidays/ 301
+	redir /how-to-talk-about-home-care-during-the-holidays/ /blog/how-to-talk-about-home-care-during-the-holidays/ 301
+	redir /importance-of-companionship-during-the-holidays /blog/importance-of-companionship-during-the-holidays/ 301
+	redir /importance-of-companionship-during-the-holidays/ /blog/importance-of-companionship-during-the-holidays/ 301
+	redir /in-home-care-vs-assisted-living-peoria /blog/in-home-care-vs-assisted-living-peoria/ 301
+	redir /in-home-care-vs-assisted-living-peoria/ /blog/in-home-care-vs-assisted-living-peoria/ 301
+	redir /indoor-exercises-for-seniors /blog/indoor-exercises-for-seniors/ 301
+	redir /indoor-exercises-for-seniors/ /blog/indoor-exercises-for-seniors/ 301
+	redir /is-alzheimers-preventable /blog/is-alzheimers-preventable/ 301
+	redir /is-alzheimers-preventable/ /blog/is-alzheimers-preventable/ 301
+	redir /light-housekeeping-tips-for-seniors-living-alone /blog/light-housekeeping-tips-for-seniors-living-alone/ 301
+	redir /light-housekeeping-tips-for-seniors-living-alone/ /blog/light-housekeeping-tips-for-seniors-living-alone/ 301
+	redir /long-term-care-costs-in-arizona-rising /blog/long-term-care-costs-in-arizona-rising/ 301
+	redir /long-term-care-costs-in-arizona-rising/ /blog/long-term-care-costs-in-arizona-rising/ 301
+	redir /long-term-care-crisis-what-families-need-to-know /blog/long-term-care-crisis-what-families-need-to-know/ 301
+	redir /long-term-care-crisis-what-families-need-to-know/ /blog/long-term-care-crisis-what-families-need-to-know/ 301
+	redir /making-new-friends-as-a-senior /blog/making-new-friends-as-a-senior/ 301
+	redir /making-new-friends-as-a-senior/ /blog/making-new-friends-as-a-senior/ 301
+	redir /managing-stress-as-a-direct-care-worker /blog/managing-stress-as-a-direct-care-worker/ 301
+	redir /managing-stress-as-a-direct-care-worker/ /blog/managing-stress-as-a-direct-care-worker/ 301
+	redir /mantras-for-caregivers /blog/mantras-for-caregivers/ 301
+	redir /mantras-for-caregivers/ /blog/mantras-for-caregivers/ 301
+	redir /new-medicaid-work-rules-in-2026-will-arizona-seniors-lose-their-home-care /blog/new-medicaid-work-rules-in-2026-will-arizona-seniors-lose-their-home-care/ 301
+	redir /new-medicaid-work-rules-in-2026-will-arizona-seniors-lose-their-home-care/ /blog/new-medicaid-work-rules-in-2026-will-arizona-seniors-lose-their-home-care/ 301
+	redir /new-years-resolutions-for-caregivers-2026 /blog/new-years-resolutions-for-caregivers-2026/ 301
+	redir /new-years-resolutions-for-caregivers-2026/ /blog/new-years-resolutions-for-caregivers-2026/ 301
+	redir /non-medical-home-care-explained /blog/non-medical-home-care-explained/ 301
+	redir /non-medical-home-care-explained/ /blog/non-medical-home-care-explained/ 301
+	redir /older-adult-scams-in-arizona-warning-signs /blog/older-adult-scams-in-arizona-warning-signs/ 301
+	redir /older-adult-scams-in-arizona-warning-signs/ /blog/older-adult-scams-in-arizona-warning-signs/ 301
+	redir /outdoor-safety-tips-for-seniors /blog/outdoor-safety-tips-for-seniors/ 301
+	redir /outdoor-safety-tips-for-seniors/ /blog/outdoor-safety-tips-for-seniors/ 301
+	redir /overcoming-loneliness-at-the-holidays-for-seniors /blog/overcoming-loneliness-at-the-holidays-for-seniors/ 301
+	redir /overcoming-loneliness-at-the-holidays-for-seniors/ /blog/overcoming-loneliness-at-the-holidays-for-seniors/ 301
+	redir /preventing-isolation-in-older-adults /blog/preventing-isolation-in-older-adults/ 301
+	redir /preventing-isolation-in-older-adults/ /blog/preventing-isolation-in-older-adults/ 301
+	redir /private-pay-vs-altcs-whats-the-difference /blog/private-pay-vs-altcs-whats-the-difference/ 301
+	redir /private-pay-vs-altcs-whats-the-difference/ /blog/private-pay-vs-altcs-whats-the-difference/ 301
+	redir /protect-senior-skin-during-the-summer /blog/protect-senior-skin-during-the-summer/ 301
+	redir /protect-senior-skin-during-the-summer/ /blog/protect-senior-skin-during-the-summer/ 301
+	redir /qualifications-required-to-be-a-direct-care-worker-in-arizona /blog/qualifications-required-to-become-a-direct-care-worker-in-arizona/ 301
+	redir /qualifications-required-to-be-a-direct-care-worker-in-arizona/ /blog/qualifications-required-to-become-a-direct-care-worker-in-arizona/ 301
+	redir /qualifications-required-to-become-a-direct-care-worker-in-arizona /blog/qualifications-required-to-become-a-direct-care-worker-in-arizona/ 301
+	redir /qualifications-required-to-become-a-direct-care-worker-in-arizona/ /blog/qualifications-required-to-become-a-direct-care-worker-in-arizona/ 301
+	redir /qualifications-required-to-become-a-direct-care-worker-with-home-care-auaf /blog/qualifications-required-to-become-a-direct-care-worker-with-home-care-auaf/ 301
+	redir /qualifications-required-to-become-a-direct-care-worker-with-home-care-auaf/ /blog/qualifications-required-to-become-a-direct-care-worker-with-home-care-auaf/ 301
+	redir /rsv-cases-rise-arizona-safety-tips-seniors /blog/rsv-cases-rise-arizona-safety-tips-seniors/ 301
+	redir /rsv-cases-rise-arizona-safety-tips-seniors/ /blog/rsv-cases-rise-arizona-safety-tips-seniors/ 301
+	redir /showing-seniors-appreciation-on-veterans-day /blog/showing-seniors-appreciation-on-veterans-day/ 301
+	redir /showing-seniors-appreciation-on-veterans-day/ /blog/showing-seniors-appreciation-on-veterans-day/ 301
+	redir /showing-your-caregiver-appreciation-during-the-holiday-season /blog/showing-your-caregiver-appreciation-during-the-holiday-season/ 301
+	redir /showing-your-caregiver-appreciation-during-the-holiday-season/ /blog/showing-your-caregiver-appreciation-during-the-holiday-season/ 301
+	redir /signs-your-loved-one-may-need-home-care-services /blog/signs-your-loved-one-may-need-home-care-services/ 301
+	redir /signs-your-loved-one-may-need-home-care-services/ /blog/signs-your-loved-one-may-need-home-care-services/ 301
+	redir /skills-that-make-great-caregivers /blog/skills-that-make-great-caregivers/ 301
+	redir /skills-that-make-great-caregivers/ /blog/skills-that-make-great-caregivers/ 301
+	redir /staying-mentally-young /blog/staying-mentally-young/ 301
+	redir /staying-mentally-young/ /blog/staying-mentally-young/ 301
+	redir /summer-emergency-kit-seniors /blog/summer-emergency-kit-seniors/ 301
+	redir /summer-emergency-kit-seniors/ /blog/summer-emergency-kit-seniors/ 301
+	redir /sun-protection-for-arizona-seniors /blog/sun-protection-for-arizona-seniors/ 301
+	redir /sun-protection-for-arizona-seniors/ /blog/sun-protection-for-arizona-seniors/ 301
+	redir /supporting-grieving-clients-during-valentines-day /blog/supporting-grieving-clients-during-valentines-day/ 301
+	redir /supporting-grieving-clients-during-valentines-day/ /blog/supporting-grieving-clients-during-valentines-day/ 301
+	redir /thanksgiving-with-seniors /blog/thanksgiving-with-seniors/ 301
+	redir /thanksgiving-with-seniors/ /blog/thanksgiving-with-seniors/ 301
+	redir /the-best-senior-friendly-hikes-parks-in-arizona /blog/the-best-senior-friendly-hikes-parks-in-arizona/ 301
+	redir /the-best-senior-friendly-hikes-parks-in-arizona/ /blog/the-best-senior-friendly-hikes-parks-in-arizona/ 301
+	redir /the-importance-of-quality-sleep-for-seniors /blog/the-importance-of-quality-sleep-for-seniors/ 301
+	redir /the-importance-of-quality-sleep-for-seniors/ /blog/the-importance-of-quality-sleep-for-seniors/ 301
+	redir /things-to-remember-when-becoming-a-caregiver /blog/things-to-remember-when-becoming-a-caregiver/ 301
+	redir /things-to-remember-when-becoming-a-caregiver/ /blog/things-to-remember-when-becoming-a-caregiver/ 301
+	redir /tips-for-aging-well /blog/tips-for-aging-well/ 301
+	redir /tips-for-aging-well/ /blog/tips-for-aging-well/ 301
+	redir /tips-for-avoiding-flu-season-for-seniors /blog/tips-for-avoiding-flu-season-for-seniors/ 301
+	redir /tips-for-avoiding-flu-season-for-seniors/ /blog/tips-for-avoiding-flu-season-for-seniors/ 301
+	redir /top-qualities-of-a-successful-direct-care-worker /blog/top-qualities-of-a-successful-direct-care-worker/ 301
+	redir /top-qualities-of-a-successful-direct-care-worker/ /blog/top-qualities-of-a-successful-direct-care-worker/ 301
+	redir /top-skills-every-direct-care-worker-should-have /blog/top-skills-every-direct-care-worker-should-have/ 301
+	redir /top-skills-every-direct-care-worker-should-have/ /blog/top-skills-every-direct-care-worker-should-have/ 301
+	redir /understanding-challenging-behaviors-in-dementia-clients /blog/understanding-challenging-behaviors-in-dementia-clients/ 301
+	redir /understanding-challenging-behaviors-in-dementia-clients/ /blog/understanding-challenging-behaviors-in-dementia-clients/ 301
+	redir /valentines-day-ideas-for-seniors-living-at-home /blog/valentines-day-ideas-for-seniors-living-at-home/ 301
+	redir /valentines-day-ideas-for-seniors-living-at-home/ /blog/valentines-day-ideas-for-seniors-living-at-home/ 301
+	redir /what-altcs-covers-for-non-medical-home-care-in-arizona /blog/what-altcs-covers-for-non-medical-home-care-in-arizona/ 301
+	redir /what-altcs-covers-for-non-medical-home-care-in-arizona/ /blog/what-altcs-covers-for-non-medical-home-care-in-arizona/ 301
+	redir /what-altcs-covers-for-non-medical-home-care-in-for-arizona /blog/what-altcs-covers-for-non-medical-home-care-in-arizona/ 301
+	redir /what-altcs-covers-for-non-medical-home-care-in-for-arizona/ /blog/what-altcs-covers-for-non-medical-home-care-in-arizona/ 301
+	redir /what-altcs-covers-non-medical-home-care-in-arizona /blog/what-altcs-covers-for-non-medical-home-care-in-arizona/ 301
+	redir /what-altcs-covers-non-medical-home-care-in-arizona/ /blog/what-altcs-covers-for-non-medical-home-care-in-arizona/ 301
+	redir /what-are-the-benefits-of-respite-care /blog/what-are-the-benefits-of-respite-care/ 301
+	redir /what-are-the-benefits-of-respite-care/ /blog/what-are-the-benefits-of-respite-care/ 301
+	redir /what-is-private-care /blog/what-is-private-care/ 301
+	redir /what-is-private-care/ /blog/what-is-private-care/ 301
+	redir /what-is-the-role-of-a-direct-care-worker /blog/what-is-the-role-of-a-direct-care-worker/ 301
+	redir /what-is-the-role-of-a-direct-care-worker/ /blog/what-is-the-role-of-a-direct-care-worker/ 301
+	redir /what-services-can-a-caregiver-assist-with /blog/what-services-can-a-caregiver-assist-with/ 301
+	redir /what-services-can-a-caregiver-assist-with/ /blog/what-services-can-a-caregiver-assist-with/ 301
+	redir /when-primary-caregiver-gets-sick /blog/when-primary-caregiver-gets-sick/ 301
+	redir /when-primary-caregiver-gets-sick/ /blog/when-primary-caregiver-gets-sick/ 301
+	redir /who-needs-home-care-services-and-why-it-matters /blog/who-needs-home-care-services-and-why-it-matters/ 301
+	redir /who-needs-home-care-services-and-why-it-matters/ /blog/who-needs-home-care-services-and-why-it-matters/ 301
+	redir /why-arizona-families-choose-home-care-for-the-holidays /blog/why-arizona-families-choose-home-care-for-the-holidays/ 301
+	redir /why-arizona-families-choose-home-care-for-the-holidays/ /blog/why-arizona-families-choose-home-care-for-the-holidays/ 301
+	redir /why-choose-private-home-care-for-short-term-recovery /blog/why-choose-private-home-care-for-short-term-recovery/ 301
+	redir /why-choose-private-home-care-for-short-term-recovery/ /blog/why-choose-private-home-care-for-short-term-recovery/ 301
+	redir /why-companionship-matters-for-seniors /blog/why-companionship-matters-for-seniors/ 301
+	redir /why-companionship-matters-for-seniors/ /blog/why-companionship-matters-for-seniors/ 301
+	redir /why-direct-care-workers-deserve-more-appreciation /blog/why-direct-care-workers-deserve-more-appreciation/ 301
+	redir /why-direct-care-workers-deserve-more-appreciation/ /blog/why-direct-care-workers-deserve-more-appreciation/ 301
+	redir /why-elderly-care-is-so-important /blog/why-elderly-care-is-so-important/ 301
+	redir /why-elderly-care-is-so-important/ /blog/why-elderly-care-is-so-important/ 301
+	redir /why-hire-in-home-care-before-the-holidays /blog/why-hire-in-home-care-before-the-holidays/ 301
+	redir /why-hire-in-home-care-before-the-holidays/ /blog/why-hire-in-home-care-before-the-holidays/ 301
+	redir /why-it-is-useful-for-care-workers-to-be-bilingual /blog/why-it-is-useful-for-care-workers-to-be-bilingual/ 301
+	redir /why-it-is-useful-for-care-workers-to-be-bilingual/ /blog/why-it-is-useful-for-care-workers-to-be-bilingual/ 301
+	redir /why-it-is-useful-for-senior-caregivers-to-be-bilingual /blog/why-it-is-useful-for-senior-caregivers-to-be-bilingual/ 301
+	redir /why-it-is-useful-for-senior-caregivers-to-be-bilingual/ /blog/why-it-is-useful-for-senior-caregivers-to-be-bilingual/ 301
+	redir /why-january-is-the-best-time-to-start-home-care /blog/why-january-is-the-best-time-to-start-home-care/ 301
+	redir /why-january-is-the-best-time-to-start-home-care/ /blog/why-january-is-the-best-time-to-start-home-care/ 301
+	redir /why-mindfulness-is-important-for-caregivers /blog/why-mindfulness-is-important-for-caregivers/ 301
+	redir /why-mindfulness-is-important-for-caregivers/ /blog/why-mindfulness-is-important-for-caregivers/ 301
+	redir /why-non-medical-care-is-a-medical-lifeline /blog/why-non-medical-care-is-a-medical-lifeline/ 301
+	redir /why-non-medical-care-is-a-medical-lifeline/ /blog/why-non-medical-care-is-a-medical-lifeline/ 301
+	redir /why-should-you-consider-home-care-services /blog/why-should-you-consider-home-care-services/ 301
+	redir /why-should-you-consider-home-care-services/ /blog/why-should-you-consider-home-care-services/ 301
+	redir /why-you-should-become-a-direct-care-worker-in-arizona /blog/why-you-should-become-a-direct-care-worker-in-arizona/ 301
+	redir /why-you-should-become-a-direct-care-worker-in-arizona/ /blog/why-you-should-become-a-direct-care-worker-in-arizona/ 301
+	redir /your-guide-to-services-covered-by-altcs-for-non-medical-home-care /blog/your-guide-to-services-covered-by-altcs-for-non-medical-home-care/ 301
+	redir /your-guide-to-services-covered-by-altcs-for-non-medical-home-care/ /blog/your-guide-to-services-covered-by-altcs-for-non-medical-home-care/ 301
+	redir /day-trip-destinations-arizona-seniors /blog/ 301
+	redir /day-trip-destinations-arizona-seniors/ /blog/ 301
+	redir /*/feed /blog/ 301
+	redir /*/feed/ /blog/ 301
+	redir /category/arizona-home-caregiver-news /blog/category/arizona-home-caregiver-news/ 301
+	redir /category/arizona-home-caregiver-news/* /blog/category/arizona-home-caregiver-news/ 301
+	redir /category/become-a-caregiver /blog/category/become-a-caregiver/ 301
+	redir /category/become-a-caregiver/* /blog/category/become-a-caregiver/ 301
+	redir /category/care /blog/category/care/ 301
+	redir /category/care/* /blog/category/care/ 301
+	redir /category/caregiver-employment /blog/category/caregiver-employment/ 301
+	redir /category/caregiver-employment/* /blog/category/caregiver-employment/ 301
+	redir /category/caregiver-for-family-member /blog/category/caregiver-for-family-member/ 301
+	redir /category/caregiver-for-family-member/* /blog/category/caregiver-for-family-member/ 301
+	redir /category/caregiver-insights /blog/category/caregiver-insights/ 301
+	redir /category/caregiver-insights/* /blog/category/caregiver-insights/ 301
+	redir /category/client-testimonials-and-stories /reviews/ 301
+	redir /category/client-testimonials-and-stories/* /reviews/ 301
+	redir /category/community-and-social-engagement /blog/category/community-and-social-engagement/ 301
+	redir /category/community-and-social-engagement/* /blog/category/community-and-social-engagement/ 301
+	redir /category/daily-living-assistance /blog/category/daily-living-assistance/ 301
+	redir /category/daily-living-assistance/* /blog/category/daily-living-assistance/ 301
+	redir /category/employment-and-caregiver-training /blog/category/employment-and-caregiver-training/ 301
+	redir /category/employment-and-caregiver-training/* /blog/category/employment-and-caregiver-training/ 301
+	redir /category/enhancing-home-environment /blog/category/enhancing-home-environment/ 301
+	redir /category/enhancing-home-environment/* /blog/category/enhancing-home-environment/ 301
+	redir /category/lifestyle-comfort-services /blog/category/lifestyle-comfort-services/ 301
+	redir /category/lifestyle-comfort-services/* /blog/category/lifestyle-comfort-services/ 301
+	redir /category/medicaid-caregiver /blog/category/medicaid-caregiver/ 301
+	redir /category/medicaid-caregiver/* /blog/category/medicaid-caregiver/ 301
+	redir /category/navigating-senior-care-options /blog/category/navigating-senior-care-options/ 301
+	redir /category/navigating-senior-care-options/* /blog/category/navigating-senior-care-options/ 301
+	redir /category/senior-home-care /blog/category/senior-home-care/ 301
+	redir /category/senior-home-care/* /blog/category/senior-home-care/ 301
+	redir /category/senior-living /blog/category/senior-living/ 301
+	redir /category/senior-living/* /blog/category/senior-living/ 301
+	redir /category/support-services-overview /blog/category/support-services-overview/ 301
+	redir /category/support-services-overview/* /blog/category/support-services-overview/ 301
+	redir /category/uncategorized /blog/ 301
+	redir /category/uncategorized/* /blog/ 301
+	redir /category /blog/ 301
+	redir /category/* /blog/ 301
+	redir /tag /blog/ 301
+	redir /tag/* /blog/ 301
+	redir /author /blog/author/home-care-auaf/ 301
+	redir /author/* /blog/author/home-care-auaf/ 301
+	redir /category/arizona-home-caregiver-news/ /blog/category/arizona-home-caregiver-news/ 301
+	redir /category/become-a-caregiver/ /blog/category/become-a-caregiver/ 301
+	redir /category/care/ /blog/category/care/ 301
+	redir /category/caregiver-employment/ /blog/category/caregiver-employment/ 301
+	redir /category/caregiver-for-family-member/ /blog/category/caregiver-for-family-member/ 301
+	redir /category/caregiver-insights/ /blog/category/caregiver-insights/ 301
+	redir /category/community-and-social-engagement/ /blog/category/community-and-social-engagement/ 301
+	redir /category/daily-living-assistance/ /blog/category/daily-living-assistance/ 301
+	redir /category/employment-and-caregiver-training/ /blog/category/employment-and-caregiver-training/ 301
+	redir /category/enhancing-home-environment/ /blog/category/enhancing-home-environment/ 301
+	redir /category/lifestyle-comfort-services/ /blog/category/lifestyle-comfort-services/ 301
+	redir /category/medicaid-caregiver/ /blog/category/medicaid-caregiver/ 301
+	redir /category/navigating-senior-care-options/ /blog/category/navigating-senior-care-options/ 301
+	redir /category/senior-home-care/ /blog/category/senior-home-care/ 301
+	redir /category/senior-living/ /blog/category/senior-living/ 301
+	redir /category/support-services-overview/ /blog/category/support-services-overview/ 301
+	redir /category/uncategorized/ /blog/ 301
+
+	root * {{.StaticFileRoot}}
+
+	file_server {
+		hide .git
+		hide .env*
+		hide Caddyfile
+	}
+
+	encode {
+		gzip
+		zstd
+	}
+
+	try_files {path} {path}.html {path}/index.html
+
+	handle_errors {
+		rewrite * /{err.status_code}.html
+		file_server
+	}
+}
