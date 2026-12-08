@@ -31,6 +31,22 @@
 		-Server
 	}
 
+	# Railway's own address sends visitors to the main domain (health check excluded). Added 2026-12-08.
+	@railwayhost {
+		host home-care-arizona-production.up.railway.app
+		not path /health
+	}
+	redir @railwayhost https://homecarearizona.com{uri} 301
+
+	# Old WordPress (Yoast) sitemap addresses go to the new sitemap. Added 2026-12-08.
+	redir /sitemap_index.xml /sitemap-index.xml 301
+	redir /post-sitemap.xml /sitemap-index.xml 301
+	redir /page-sitemap.xml /sitemap-index.xml 301
+	redir /category-sitemap.xml /sitemap-index.xml 301
+	redir /post_tag-sitemap.xml /sitemap-index.xml 301
+	redir /author-sitemap.xml /sitemap-index.xml 301
+	redir /local-sitemap.xml /sitemap-index.xml 301
+
 	# 301 redirects for old WordPress URLs
 	redir /contact-us /contact/ 301
 	redir /contact-us/ /contact/ 301
