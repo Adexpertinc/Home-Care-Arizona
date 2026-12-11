@@ -120,6 +120,8 @@
 	redir /blog/page/* /blog/ 301
 	redir /feed /blog/ 301
 	redir /feed/ /blog/ 301
+	redir /2026/02/27 /blog/ 301
+	redir /2026/02/27/ /blog/ 301
 	redir /comments/feed /blog/ 301
 	redir /comments/feed/ /blog/ 301
 	redir /10-meaningful-ways-to-celebrate-caregiver-appreciation-month /blog/10-meaningful-ways-to-celebrate-caregiver-appreciation-month/ 301
