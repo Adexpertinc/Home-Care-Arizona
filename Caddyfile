@@ -22,6 +22,10 @@
 
 	respond /health 200
 
+	# Send www to the bare domain (Critical SEO task, 2026-12-11).
+	@www host www.homecarearizona.com
+	redir @www https://homecarearizona.com{uri} 301
+
 	# Security headers
 	header {
 		X-XSS-Protection "1; mode=block"
