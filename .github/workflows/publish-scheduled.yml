@@ -1,0 +1,45 @@
+name: Publish scheduled posts
+# Every 15 minutes: publishes any blog post on the scheduled-posts branch whose time has passed
+# (hca_publish.py run-due) and pushes it to main. Railway deploys main on every push.
+# Added by Claude for AdExpert, 2026-12-11 (same setup as Omni Dental).
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-scheduled
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the queue
+        id: q
+        run: |
+          if git ls-remote --exit-code --heads origin scheduled-posts >/dev/null; then
+            git fetch -q origin scheduled-posts
+            git worktree add -q ../queue FETCH_HEAD
+            echo "has=1" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Publish due posts
+        id: run
+        if: steps.q.outputs.has == '1'
+        run: python3 ../queue/hca_publish.py run-due --site . --queue ../queue/queue
+      - name: Push
+        if: steps.run.outputs.published != ''
+        run: |
+          git config user.name "Claude (scheduled)"
+          git config user.email "noreply@anthropic.com"
+          git add -A
+          git commit -q -m "Publish scheduled post(s): ${{ steps.run.outputs.published }} (${{ steps.run.outputs.version }})"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+          cd ../queue
+          git config user.name "Claude (scheduled)"
+          git config user.email "noreply@anthropic.com"
+          git add -A
+          git commit -q -m "Published: ${{ steps.run.outputs.published }}"
+          git push -q origin HEAD:scheduled-posts
