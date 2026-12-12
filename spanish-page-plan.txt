@@ -78,7 +78,7 @@ Meta (144): Cuidado privado en casa con visitas de al menos 4 horas al día. No 
 12. /es/cuidado-despues-de-cirugia/  (English: /post-surgery-home-care/)
 Focus keyword: cuidados después de una operación  [20/mo, KD 0]
 Secondary: cuidado después de cirugía en casa; recuperación en casa; ayuda después del hospital
-H1: Ayuda en casa después de una cirugía
+H1: Cuidados después de una operación: ayuda en casa
 Title (53): Ayuda en Casa Después de una Cirugía | Home Care AUAF
 Meta (149): Apoyo no médico en casa después de una cirugía o estancia en el hospital: rutina diaria, comidas, recordatorios y compañía en el condado de Maricopa.
 
