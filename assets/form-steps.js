@@ -1,3 +1,4 @@
+var HC_ES=document.documentElement.lang==="es";
 /* Care form steps: every tab keeps the same height.
    Step 1 = contact fields (+ services). Then at most two questions (or one extra row) per step.
    Last step has Back + Send. Fields, names and form-name unchanged; without JS the full form shows. */
@@ -34,11 +35,11 @@
       items.forEach(function (x) { holder.appendChild(x); });
       var bar = document.createElement('div'); bar.className = 'crf-actions';
       if (n) {
-        var back = document.createElement('button'); back.type = 'button'; back.className = 'crf-back'; back.textContent = 'Back';
+        var back = document.createElement('button'); back.type = 'button'; back.className = 'crf-back'; back.textContent = HC_ES?'Atrás':'Back';
         back.addEventListener('click', function () { show(n - 1); }); bar.appendChild(back);
       }
       if (n < groups.length - 1) {
-        var next = document.createElement('button'); next.type = 'button'; next.className = 'crf-next'; next.textContent = 'Next';
+        var next = document.createElement('button'); next.type = 'button'; next.className = 'crf-next'; next.textContent = HC_ES?'Siguiente':'Next';
         next.addEventListener('click', function () { if (valid(st)) show(n + 1); }); bar.appendChild(next);
       } else if (submit) bar.appendChild(submit);
       st.appendChild(bar);

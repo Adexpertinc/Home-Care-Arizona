@@ -22,6 +22,10 @@
 
 	respond /health 200
 
+	# Send www to the bare domain (Critical SEO task, 2026-12-11).
+	@www host www.homecarearizona.com
+	redir @www https://homecarearizona.com{uri} 301
+
 	# Security headers
 	header {
 		X-XSS-Protection "1; mode=block"
@@ -43,6 +47,10 @@
 		file {path}
 	}
 	header @immutable_assets Cache-Control "public, max-age=31536000, immutable"
+
+	# .m4v has no built-in type here, and with nosniff iPhones refuse to play it. Added 2026-12-12.
+	@m4v path *.m4v
+	header @m4v Content-Type "video/mp4"
 
 	@media_assets {
 		path *.jpg *.jpeg *.png *.webp *.avif *.gif *.svg *.ico *.woff *.woff2 *.ttf *.otf *.mp4 *.m4v *.webm *.mp3
@@ -125,6 +133,8 @@
 	redir /blog/page/* /blog/ 301
 	redir /feed /blog/ 301
 	redir /feed/ /blog/ 301
+	redir /2026/02/27 /blog/ 301
+	redir /2026/02/27/ /blog/ 301
 	redir /comments/feed /blog/ 301
 	redir /comments/feed/ /blog/ 301
 	redir /10-meaningful-ways-to-celebrate-caregiver-appreciation-month /blog/10-meaningful-ways-to-celebrate-caregiver-appreciation-month/ 301
