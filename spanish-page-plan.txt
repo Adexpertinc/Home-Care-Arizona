@@ -1,0 +1,196 @@
+1. /es/  (English: /)
+Focus keyword: cuidado de ancianos en casa  [40/mo, KD 16 (head term cuidado de ancianos 260/mo, KD 21)]
+Secondary: cuidado de ancianos; cuidado de adultos mayores en casa; cuidado en el hogar; home care en español (90)
+H1: Cuidado de ancianos en casa en Phoenix y el condado de Maricopa
+Title (55): Cuidado de Ancianos en Casa en Phoenix | Home Care AUAF
+Meta (151): Cuidado de ancianos en casa en el condado de Maricopa: ALTCS, pago privado y cuidador familiar. Cuidadores que hablan español. Llame al (602) 536-9000.
+
+2. /es/nosotros/  (English: /about/)
+Focus keyword: agencia de cuidado de ancianos  [70/mo, KD 2]
+Secondary: agencia de cuidado en el hogar (50); agencia de cuidadores; registrada con AHCCCS
+H1: Somos Home Care Powered by AUAF, agencia de cuidado de ancianos en Arizona
+Title (57): Agencia de Cuidado de Ancianos en Peoria | Home Care AUAF
+Meta (148): Conozca a Home Care Powered by AUAF: agencia de cuidado no médico en Peoria, registrada con AHCCCS, al servicio de familias del condado de Maricopa.
+
+3. /es/servicios/  (English: /services/)
+Focus keyword: cuidado de adultos mayores  [140/mo, KD 21]
+Secondary: servicios de cuidado de ancianos; cuidado de adultos mayores en casa; servicios para personas mayores
+H1: Servicios de cuidado de adultos mayores en casa
+Title (56): Servicios de Cuidado de Adultos Mayores | Home Care AUAF
+Meta (148): Cuidado personal, compañía, cuidado de relevo, ayuda en el hogar y más para adultos mayores en el condado de Maricopa. Servicios no médicos en casa.
+
+4. /es/cuidado-de-asistente/  (English: /attendant-care/)
+Focus keyword: cuidado de asistente ALTCS  [no measurable volume; matches the ALTCS service name in Spanish]
+Secondary: attendant care en español; cuidado de asistente en casa; servicios de ALTCS
+H1: Cuidado de asistente (attendant care) con ALTCS en Arizona
+Title (58): Cuidado de Asistente con ALTCS en Arizona | Home Care AUAF
+Meta (147): Cuidado de asistente para miembros de ALTCS: ayuda personal y con la rutina diaria en casa, según el plan autorizado por su administrador de casos.
+
+5. /es/cuidado-de-personas-mayores/  (English: /senior-home-care/)
+Focus keyword: cuidado de personas mayores  [210/mo, KD 21]
+Secondary: cuidado de personas mayores en casa; cuidado de abuelos; ayuda para adultos mayores
+H1: Cuidado de personas mayores en casa en el condado de Maricopa
+Title (52): Cuidado de Personas Mayores en Casa | Home Care AUAF
+Meta (143): Ayuda con la rutina diaria, seguridad y compañía para que sus seres queridos sigan viviendo en casa. Cuidadores capacitados que hablan español.
+
+6. /es/cuidado-de-demencia/  (English: /dementia-home-care/)
+Focus keyword: cuidado de personas con alzheimer  [10/mo, KD 0]
+Secondary: cuidado de demencia en casa; cuidado de ancianos con demencia; cuidado para alzheimer
+H1: Cuidado en casa para personas con Alzheimer y demencia
+Title (58): Cuidado en Casa para Alzheimer y Demencia | Home Care AUAF
+Meta (139): Días tranquilos y estructurados con apoyo amable para personas con pérdida de memoria. Cuidado no médico en casa en el condado de Maricopa.
+
+7. /es/cuidado-de-relevo/  (English: /respite-care/)
+Focus keyword: cuidado de relevo  [20/mo, KD 0]
+Secondary: relevo para cuidadores; descanso para cuidadores; cuidado de relevo en casa
+H1: Cuidado de relevo en casa para cuidadores familiares
+Title (53): Cuidado de Relevo en Casa en Phoenix | Home Care AUAF
+Meta (142): Un cuidador capacitado le ayuda en casa para que usted pueda descansar. Cuidado de relevo con pago privado o autorizado por ALTCS en Maricopa.
+
+8. /es/acompanante-para-adultos-mayores/  (English: /companion-care/)
+Focus keyword: acompañante de adultos mayores  [20/mo, KD 0]
+Secondary: acompañante para adultos mayores; acompañamiento de adultos mayores; compañía para ancianos
+H1: Acompañante para adultos mayores en casa
+Title (60): Acompañante para Adultos Mayores en Phoenix | Home Care AUAF
+Meta (141): Conversación, paseos, juegos y mandados para adultos mayores que pasan mucho tiempo solos. Servicio de compañía con pago privado en Maricopa.
+
+9. /es/cuidado-personal-en-casa/  (English: /personal-care/)
+Focus keyword: cuidado personal en casa  [10/mo, KD 0]
+Secondary: cuidado personal para ancianos; asistencia personal; ayuda para bañarse y vestirse
+H1: Cuidado personal en casa para adultos mayores
+Title (55): Cuidado Personal en Casa para Ancianos | Home Care AUAF
+Meta (138): Ayuda respetuosa para bañarse, vestirse, arreglarse e ir al baño en casa. Cuidado personal no médico por ALTCS o pago privado en Maricopa.
+
+10. /es/ayuda-en-el-hogar/  (English: /homemaker-services/)
+Focus keyword: ayuda para ancianos en el hogar  [ayuda para ancianos 20/mo, KD 0]
+Secondary: limpieza ligera para personas mayores; preparación de comidas; lavandería
+H1: Ayuda en el hogar para ancianos: limpieza ligera y comidas
+Title (48): Ayuda en el Hogar para Ancianos | Home Care AUAF
+Meta (144): Limpieza ligera, lavandería y preparación de comidas para que su ser querido viva en una casa segura y en orden. Servicio no médico en Maricopa.
+
+11. /es/cuidado-privado/  (English: /private-duty-home-care/)
+Focus keyword: cuidado de ancianos por horas  [20/mo, KD 0]
+Secondary: cuidadora privada; cuidado privado de ancianos; cuidado en casa con pago privado
+H1: Cuidado privado de ancianos por horas en casa
+Title (54): Cuidado Privado de Ancianos por Horas | Home Care AUAF
+Meta (144): Cuidado privado en casa con visitas de al menos 4 horas al día. No se requiere un mínimo de horas por semana. Evaluación en casa sin compromiso.
+
+12. /es/cuidado-despues-de-cirugia/  (English: /post-surgery-home-care/)
+Focus keyword: cuidados después de una operación  [20/mo, KD 0]
+Secondary: cuidado después de cirugía en casa; recuperación en casa; ayuda después del hospital
+H1: Ayuda en casa después de una cirugía
+Title (53): Ayuda en Casa Después de una Cirugía | Home Care AUAF
+Meta (149): Apoyo no médico en casa después de una cirugía o estancia en el hospital: rutina diaria, comidas, recordatorios y compañía en el condado de Maricopa.
+
+13. /es/altcs/  (English: /altcs-home-care/)
+Focus keyword: altcs arizona  [320/mo, KD 24 (altcs 2,400/mo, KD 40; ahcccs en español 50/mo)]
+Secondary: altcs en español; requisitos de ALTCS; cuidado en casa con ALTCS; ahcccs en español
+H1: ALTCS en Arizona: cuidado no médico en casa
+Title (50): ALTCS en Arizona: Cuidado en Casa | Home Care AUAF
+Meta (155): Cómo funciona ALTCS para el cuidado no médico en casa: evaluación, plan de salud, administrador de casos y horas autorizadas. Le ayudamos con la solicitud.
+
+14. /es/cuidador-familiar-pagado/  (English: /paid-family-caregiver/)
+Focus keyword: pago por cuidar a un familiar  [20/mo, KD 0 (como cobrar por cuidar a un familiar 20/mo)]
+Secondary: cuidador familiar pagado; cuidador familiar en Arizona; trabajador de cuidado directo
+H1: Pago por cuidar a un familiar en Arizona: usted podría calificar
+Title (57): Pago por Cuidar a un Familiar en Arizona | Home Care AUAF
+Meta (142): Un miembro de ALTCS puede elegir a un familiar como cuidador. Usted podría calificar para recibir pago de nuestra agencia como cuidador (DCW).
+
+15. /es/costo-de-cuidado-en-casa/  (English: /home-care-cost/)
+Focus keyword: cuánto cobra una cuidadora de ancianos  [20/mo, KD 0]
+Secondary: costo de cuidado de ancianos en casa; cuanto cuesta un cuidador; precio de cuidado en casa
+H1: ¿Cuánto cobra una cuidadora de ancianos en casa?
+Title (57): ¿Cuánto Cobra una Cuidadora de Ancianos? | Home Care AUAF
+Meta (148): Qué define el costo del cuidado en casa, cómo funciona el pago privado y cuándo ALTCS puede cubrirlo. Su tarifa se fija tras una evaluación en casa.
+
+16. /es/empleos/  (English: /careers/)
+Focus keyword: trabajo cuidando ancianos  [20/mo, KD 0 (trabajo de cuidadora de ancianos 20; caregiver trabajo 20)]
+Secondary: trabajos de cuidador en Phoenix; empleo de cuidadora; trabajador de cuidado directo
+H1: Trabajo cuidando ancianos en el condado de Maricopa
+Title (53): Trabajo Cuidando Ancianos en Phoenix | Home Care AUAF
+Meta (151): Únase a nuestro equipo de trabajadores de cuidado directo. Capacitación sin costo para los aspirantes y beneficios para el personal de tiempo completo.
+
+17. /es/preguntas-frecuentes/  (English: /faq/)
+Focus keyword: preguntas sobre el cuidado en casa  [no measurable volume (supports all pages, FAQ schema)]
+Secondary: ALTCS preguntas; cuidador familiar preguntas; cómo empezar
+H1: Preguntas frecuentes sobre el cuidado en casa
+Title (59): Preguntas Frecuentes sobre Cuidado en Casa | Home Care AUAF
+Meta (145): Respuestas sobre el cuidado no médico en casa en el condado de Maricopa: servicios, cómo empezar, ALTCS, cuidador familiar, costo y capacitación.
+
+18. /es/resenas/  (English: /reviews/)
+Focus keyword: opiniones de Home Care Powered by AUAF  [brand searches]
+Secondary: reseñas de Google; opiniones de familias
+H1: Opiniones de familias sobre Home Care Powered by AUAF
+Title (46): Opiniones y Reseñas en Google | Home Care AUAF
+Meta (140): Lea lo que dicen las familias en Google sobre Home Care Powered by AUAF: 4.9 estrellas en 37 reseñas. Cuidado no médico en casa en Maricopa.
+
+19. /es/contacto/  (English: /contact/)
+Focus keyword: contacto Home Care Powered by AUAF  [brand searches]
+Secondary: oficina en Peoria; llamar en español
+H1: Contáctenos: hablamos español
+Title (44): Contacto | Home Care Powered by AUAF Arizona
+Meta (135): Llame al (602) 536-9000 o envíe el formulario. Oficina en 9163 W Union Hills Dr, Suite 114, Peoria. Lunes a viernes, 8:30 AM a 5:00 PM.
+
+20. /es/areas/  (English: /areas/)
+Focus keyword: cuidado de ancianos cerca de mí  [110/mo, KD 7]
+Secondary: cuidado de ancianos en Phoenix; condado de Maricopa; West Valley y East Valley
+H1: Áreas de servicio: cuidado de ancianos en el condado de Maricopa
+Title (51): Cuidado de Ancianos Cerca de Usted | Home Care AUAF
+Meta (140): Cuidado no médico en casa en Phoenix, Glendale, Peoria, Surprise, Sun City, Goodyear, Avondale, Mesa y más ciudades del condado de Maricopa.
+
+21. /es/areas/avondale/  (English: /areas/avondale/)
+Focus keyword: cuidado de ancianos en Avondale  [no measurable volume per city (local map searches)]
+Secondary: cuidado en casa en Avondale AZ; cuidadores en Avondale
+H1: Cuidado de ancianos en casa en Avondale, AZ
+Title (52): Cuidado de Ancianos en Avondale, AZ | Home Care AUAF
+Meta (145): Cuidado no médico en casa en Avondale: cuidado personal, compañía, relevo y ayuda en el hogar, con ALTCS o pago privado. Llame al (602) 536-9000.
+
+22. /es/areas/glendale/  (English: /areas/glendale/)
+Focus keyword: cuidado de ancianos en Glendale  [no measurable volume per city (local map searches)]
+Secondary: cuidado en casa en Glendale AZ; cuidadores en Glendale
+H1: Cuidado de ancianos en casa en Glendale, AZ
+Title (52): Cuidado de Ancianos en Glendale, AZ | Home Care AUAF
+Meta (145): Cuidado no médico en casa en Glendale: cuidado personal, compañía, relevo y ayuda en el hogar, con ALTCS o pago privado. Llame al (602) 536-9000.
+
+23. /es/areas/goodyear/  (English: /areas/goodyear/)
+Focus keyword: cuidado de ancianos en Goodyear  [no measurable volume per city (local map searches)]
+Secondary: cuidado en casa en Goodyear AZ; cuidadores en Goodyear
+H1: Cuidado de ancianos en casa en Goodyear, AZ
+Title (52): Cuidado de Ancianos en Goodyear, AZ | Home Care AUAF
+Meta (145): Cuidado no médico en casa en Goodyear: cuidado personal, compañía, relevo y ayuda en el hogar, con ALTCS o pago privado. Llame al (602) 536-9000.
+
+24. /es/areas/peoria/  (English: /areas/peoria/)
+Focus keyword: cuidado de ancianos en Peoria  [no measurable volume per city (local map searches)]
+Secondary: cuidado en casa en Peoria AZ; cuidadores en Peoria
+H1: Cuidado de ancianos en casa en Peoria, AZ
+Title (50): Cuidado de Ancianos en Peoria, AZ | Home Care AUAF
+Meta (143): Cuidado no médico en casa en Peoria: cuidado personal, compañía, relevo y ayuda en el hogar, con ALTCS o pago privado. Llame al (602) 536-9000.
+
+25. /es/areas/sun-city/  (English: /areas/sun-city/)
+Focus keyword: cuidado de ancianos en Sun City  [no measurable volume per city (local map searches)]
+Secondary: cuidado en casa en Sun City AZ; cuidadores en Sun City
+H1: Cuidado de ancianos en casa en Sun City, AZ
+Title (52): Cuidado de Ancianos en Sun City, AZ | Home Care AUAF
+Meta (145): Cuidado no médico en casa en Sun City: cuidado personal, compañía, relevo y ayuda en el hogar, con ALTCS o pago privado. Llame al (602) 536-9000.
+
+26. /es/areas/sun-city-west/  (English: /areas/sun-city-west/)
+Focus keyword: cuidado de ancianos en Sun City West  [no measurable volume per city (local map searches)]
+Secondary: cuidado en casa en Sun City West AZ; cuidadores en Sun City West
+H1: Cuidado de ancianos en casa en Sun City West, AZ
+Title (57): Cuidado de Ancianos en Sun City West, AZ | Home Care AUAF
+Meta (150): Cuidado no médico en casa en Sun City West: cuidado personal, compañía, relevo y ayuda en el hogar, con ALTCS o pago privado. Llame al (602) 536-9000.
+
+27. /es/areas/surprise/  (English: /areas/surprise/)
+Focus keyword: cuidado de ancianos en Surprise  [no measurable volume per city (local map searches)]
+Secondary: cuidado en casa en Surprise AZ; cuidadores en Surprise
+H1: Cuidado de ancianos en casa en Surprise, AZ
+Title (52): Cuidado de Ancianos en Surprise, AZ | Home Care AUAF
+Meta (145): Cuidado no médico en casa en Surprise: cuidado personal, compañía, relevo y ayuda en el hogar, con ALTCS o pago privado. Llame al (602) 536-9000.
+
+- /es/privacidad/  (English: /privacy/): Política de privacidad (translated as written, indexed, no keyword)
+
+- /es/terminos/  (English: /terms/): Términos y condiciones (translated as written, indexed, no keyword)
+
+- /es/gracias/  (English: /thank-you/): Gracias page after a Spanish form (noindex, like English)
+
+- (no Spanish page)  (English: /podcast/): Arizona has no Spanish show: the Spanish menu links to the English podcast, labeled "Podcast (en inglés)"

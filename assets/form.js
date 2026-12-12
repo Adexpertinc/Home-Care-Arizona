@@ -1,3 +1,4 @@
+var HC_ES=document.documentElement.lang==="es";
 /* Care request form enhancements (design only; field names, values, required rules and form-name unchanged).
    1. Animated blue-to-teal gradient for the tab icons.
    2. Each Yes/No question becomes a compact dropdown (same name, same Yes/No values, still required).
@@ -36,7 +37,7 @@
       var sel = document.createElement('select');
       sel.id = id; sel.name = radios[0].name;
       if (radios.some(function (r) { return r.required; })) sel.required = true;
-      var ph = document.createElement('option'); ph.value = ''; ph.textContent = 'Select'; ph.disabled = true; ph.selected = true;
+      var ph = document.createElement('option'); ph.value = ''; ph.textContent = HC_ES?'Elija':'Select'; ph.disabled = true; ph.selected = true;
       sel.appendChild(ph);
       radios.forEach(function (r) {
         var o = document.createElement('option'); o.value = r.value;

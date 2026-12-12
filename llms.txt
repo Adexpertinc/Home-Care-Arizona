@@ -175,3 +175,10 @@ Services include personal care, companion care, homemaker services, respite care
 - [Privacy Policy](https://homecarearizona.com/privacy/): How Home Care Powered by AUAF collects, uses and protects your information, including call tracking and recording with CallRail and Google Ads.
 - [Terms and Conditions](https://homecarearizona.com/terms/): The terms for using the Home Care Powered by AUAF website, including forms, recorded calls, program information and our Peoria office contact details.
 - [Sitemap](https://homecarearizona.com/sitemap-index.xml)
+
+## Páginas en español (Spanish pages)
+- [Cuidado de Ancianos en Casa en Phoenix](https://homecarearizona.com/es/): Cuidado de ancianos en casa en el condado de Maricopa: ALTCS, pago privado y cuidador familiar. Cuidadores que hablan español. Llame al (602) 536-9000.
+- [ALTCS en Arizona: Cuidado en Casa](https://homecarearizona.com/es/altcs/): Cómo funciona ALTCS para el cuidado no médico en casa: evaluación, plan de salud, administrador de casos y horas autorizadas. Le ayudamos con la solicitud.
+- [Pago por Cuidar a un Familiar en Arizona](https://homecarearizona.com/es/cuidador-familiar-pagado/): Un miembro de ALTCS puede elegir a un familiar como cuidador. Usted podría calificar para recibir pago de nuestra agencia como cuidador (DCW).
+- [¿Cuánto Cobra una Cuidadora de Ancianos?](https://homecarearizona.com/es/costo-de-cuidado-en-casa/): Qué define el costo del cuidado en casa, cómo funciona el pago privado y cuándo ALTCS puede cubrirlo. Su tarifa se fija tras una evaluación en casa.
+- [Trabajo Cuidando Ancianos en Phoenix](https://homecarearizona.com/es/empleos/): Únase a nuestro equipo de trabajadores de cuidado directo. Capacitación sin costo para los aspirantes y beneficios para el personal de tiempo completo.

@@ -1,3 +1,4 @@
+var HC_ES=document.documentElement.lang==="es";
 /* Reviews carousel: one row of cards, scroll with buttons, swipe or keyboard. */
 (function(){
   var list=document.querySelector('.hca-rev .rev-grid'); if(!list) return;
@@ -7,7 +8,7 @@
   prev.addEventListener('click',function(){ list.scrollBy({left:-step(),behavior:'smooth'}); });
   next.addEventListener('click',function(){ list.scrollBy({left:step(),behavior:'smooth'}); });
   list.addEventListener('scroll',function(){ clearTimeout(list._t); list._t=setTimeout(upd,80); },{passive:true});
-  list.setAttribute('tabindex','0'); list.setAttribute('aria-label','Google reviews');
+  list.setAttribute('tabindex','0'); list.setAttribute('aria-label',HC_ES?'Reseñas de Google':'Google reviews');
   addEventListener('resize',upd); upd();
 })();
 /* Avatars with initials, Read more on long reviews */
@@ -23,9 +24,9 @@
       by.appendChild(av); by.appendChild(who);
     }
     var p=card.querySelector('blockquote p'); if(!p) return;
-    var b=document.createElement('button'); b.type='button'; b.className='rev-more'; b.textContent='Read more';
+    var b=document.createElement('button'); b.type='button'; b.className='rev-more'; b.textContent=HC_ES?'Leer más':'Read more';
     b.setAttribute('aria-expanded','false');
-    b.addEventListener('click',function(){var o=card.classList.toggle('is-open');b.textContent=o?'Read less':'Read more';b.setAttribute('aria-expanded',o);});
+    b.addEventListener('click',function(){var o=card.classList.toggle('is-open');b.textContent=o?(HC_ES?'Leer menos':'Read less'):(HC_ES?'Leer más':'Read more');b.setAttribute('aria-expanded',o);});
     p.parentNode.after(b);
     function chk(){ if(card.classList.contains('is-open')) return; b.hidden=p.scrollHeight<=p.clientHeight+2; }
     chk(); addEventListener('resize',chk); if(document.fonts) document.fonts.ready.then(chk);
