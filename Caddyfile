@@ -35,10 +35,19 @@
 	# Caching: hashed build assets never change, so cache them for a year. Images/fonts/video
 	# change rarely, so 30 days. Everything else (HTML pages) gets a short, revalidated cache
 	# so content edits show up right away. Added 2026-12-09.
-	@immutable_assets path /_astro/*
+	# `file {path}` on both matchers: only apply the long cache when the file actually exists,
+	# so a broken/mismatched filename 404s with a short cache instead of getting stuck in
+	# visitors' browsers for a year/30 days until the cache expires. Added 2026-12-12.
+	@immutable_assets {
+		path /_astro/*
+		file {path}
+	}
 	header @immutable_assets Cache-Control "public, max-age=31536000, immutable"
 
-	@media_assets path *.jpg *.jpeg *.png *.webp *.avif *.gif *.svg *.ico *.woff *.woff2 *.ttf *.otf *.mp4 *.m4v *.webm *.mp3
+	@media_assets {
+		path *.jpg *.jpeg *.png *.webp *.avif *.gif *.svg *.ico *.woff *.woff2 *.ttf *.otf *.mp4 *.m4v *.webm *.mp3
+		file {path}
+	}
 	header @media_assets Cache-Control "public, max-age=2592000"
 
 	@short_cache {
