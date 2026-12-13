@@ -1,0 +1,21 @@
+/* Mobile header call pill v1 (2026-12-12, Sam; from Home Care Chicago): visible phone number instead of the phone icon (CallRail swaps it at launch) */
+.hdr-call{display:none}
+@media (max-width:1023px){
+html body .hdr .hdr-in a.hdr-call{display:inline-flex!important;align-items:center;gap:8px;flex:none;margin:0 6px 0 auto!important;padding:5px 12px 5px 5px;min-height:44px;border-radius:999px;background:linear-gradient(135deg,#EAF6F4,#EEF4FB);box-shadow:inset 0 0 0 1px #D3E7E3,0 8px 18px -14px rgba(8,41,70,.55);text-decoration:none!important;color:#0B2545!important;-webkit-tap-highlight-color:transparent;transition:transform .15s}
+html body .hdr .hdr-in a.hdr-call:active{transform:scale(.97)}
+.hdr-call .hc-ic{position:relative;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#0E7C72;flex:none}
+.hdr-call .hc-ic::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 0 rgba(18,160,143,.45);animation:hc-ring 3.2s ease-out infinite}
+html body .hdr-call .hc-svg{width:17px;height:17px;fill:none;stroke:#fff!important;stroke-width:2;stroke-linejoin:round;animation:hc-wig 3.2s ease-in-out infinite;transform-origin:50% 60%}
+.hdr-call .hc-t{display:flex;flex-direction:column;line-height:1.05;text-align:start}
+.hdr-call .hc-t small{color:#0E7C72;font:700 10px/1.1 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.hdr-call .hc-t b{margin-top:2px;color:#0B2545;font:800 15px/1.1 'Plus Jakarta Sans',system-ui,sans-serif;letter-spacing:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+[dir=rtl] html body .hdr .hdr-in a.hdr-call,html[dir=rtl] body .hdr .hdr-in a.hdr-call{margin:0 auto 0 6px!important;padding:5px 5px 5px 12px}
+}
+@media (max-width:374px){html body .hdr .hdr-in a.hdr-call{padding:4px 10px 4px 4px;gap:6px}.hdr-call .hc-ic{width:28px;height:28px}html body .hdr-call .hc-svg{width:14px;height:14px}.hdr-call .hc-t b{font-size:13.5px}.hdr-call .hc-t small{font-size:9px}}
+@media (max-width:339px){.hdr-call .hc-ic{display:none}}
+@keyframes hc-ring{0%,55%{box-shadow:0 0 0 0 rgba(18,160,143,.45)}85%,100%{box-shadow:0 0 0 9px rgba(18,160,143,0)}}
+@keyframes hc-wig{0%,52%,72%,100%{transform:rotate(0)}56%{transform:rotate(-14deg)}60%{transform:rotate(12deg)}64%{transform:rotate(-10deg)}68%{transform:rotate(6deg)}}
+@media (prefers-reduced-motion:reduce){.hdr-call .hc-ic::after,html body .hdr-call .hc-svg{animation:none}}
+
+/* v2: same bold number on every page (Inter weights differ per page; Plus Jakarta Sans 800 loads site wide) */
+@media (max-width:1023px){html body .hdr .hdr-in a.hdr-call .hc-t b{font-weight:800!important;letter-spacing:0!important;font-family:'Plus Jakarta Sans',system-ui,sans-serif!important}html body .hdr .hdr-in a.hdr-call .hc-t small{font-weight:700!important;font-family:'Plus Jakarta Sans',system-ui,sans-serif!important}}

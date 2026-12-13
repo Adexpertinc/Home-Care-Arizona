@@ -1,0 +1,4 @@
+/* Bottom call bar reveal v1 (2026-12-12): hidden while the hero buttons show, slides up after */
+html body .sticky-call{transition:transform .32s cubic-bezier(.2,.8,.2,1),opacity .25s ease,visibility .32s}
+html.sc-js:not(.sc-ready) body .sticky-call,html.sc-ready body.sc-hide .sticky-call{transform:translateY(115%)!important;opacity:0!important;visibility:hidden!important;pointer-events:none!important}
+@media (prefers-reduced-motion:reduce){html body .sticky-call{transition:none}}
