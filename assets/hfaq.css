@@ -1,0 +1,60 @@
+/* Home Care Arizona FAQ hub v1 (2026-12-12, Sam; from Home Care Chicago v4): search + live count + topic chips on every screen (Omni concept), flat groups, deep links */
+.hf-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+html body main section.faq-hub [hidden]{display:none!important}
+html body main section.faq-hub{padding-top:clamp(28px,4vw,56px)!important}
+html body main section.faq-hub .fh-grid{display:block!important;max-width:940px;margin:0 auto}
+html body main section.faq-hub .fh-top{text-align:center;margin:0 auto 30px}
+html body main section.faq-hub .fh-top .fh-intro-box{padding:0!important;background:none!important;border:0!important;box-shadow:none!important;max-width:760px;margin:0 auto}
+html body main section.faq-hub .fh-top .fh-intro-box h2{color:#0B2545!important;margin:0 0 10px!important}
+html body main section.faq-hub .fh-top .fh-intro-box h2::after{margin-left:auto!important;margin-right:auto!important}
+html body main section.faq-hub .fh-top .fh-intro-box p{color:#3F536B!important;margin:0!important}
+.hf-search{display:flex;align-items:center;gap:10px;max-width:680px;margin:22px auto 0;background:#fff;border-radius:999px;padding:6px 6px 6px 20px;box-shadow:0 0 0 1px #DCE6F2,0 18px 40px -26px rgba(15,58,99,.55);text-align:start}
+.hf-search svg{flex:none;width:20px;height:20px;color:#2460A7}
+html body .hf-search input{flex:1;min-width:0;height:50px;border:0!important;outline:0;background:none!important;box-shadow:none!important;padding:0!important;margin:0;font:500 17px/1.2 Poppins,system-ui,sans-serif;color:#0B2545}
+.hf-search input::placeholder{color:#6B7C90;opacity:1}
+.hf-search input::-webkit-search-cancel-button{cursor:pointer}
+.hf-search:focus-within{box-shadow:0 0 0 3px rgba(36,96,167,.35),0 18px 40px -26px rgba(15,58,99,.55)}
+.hf-count{flex:none;padding:12px 18px;border-radius:999px;background:#0B2545;color:#fff;font:600 14px/1 Poppins,system-ui,sans-serif;white-space:nowrap}
+.hf-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:20px auto 0}
+.hf-chip{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:6px 14px 6px 7px;border:1px solid #DCE6F2;border-radius:999px;background:#fff;color:#0B2545;font:600 15px/1.1 Poppins,system-ui,sans-serif;cursor:pointer;transition:box-shadow .2s,background-color .2s,color .2s}
+.hf-chip[data-cat=all]{padding-left:18px}
+.hf-ic{display:inline-grid;place-items:center;flex:none;width:36px;height:36px;border-radius:50%;background:#EAF2FC}
+.hf-ic svg{width:24px;height:24px}
+.hf-chip b{display:inline-grid;place-items:center;min-width:28px;height:24px;padding:0 7px;border-radius:999px;background:#EAF2FC;color:#2460A7;font-size:14px;font-weight:600}
+.hf-chip:hover{box-shadow:0 8px 20px rgba(8,41,70,.09)}
+.hf-chip[aria-selected=true]{background:#0B2545;border-color:#0B2545;color:#fff}
+.hf-chip[aria-selected=true] b{background:rgba(255,255,255,.18);color:#fff}
+.hf-chip[aria-selected=true] .hf-ic{background:#fff}
+.hf-chip:focus-visible,.hf-more:focus-visible{outline:3px solid rgba(36,96,167,.5);outline-offset:2px}
+.hf-empty{margin:0 0 26px;padding:26px 20px;border-radius:20px;background:#EAF2FC;color:#0F3A63;text-align:center}
+.hf-empty p{margin:0 0 14px;font-weight:600}
+.hf-more{display:block;margin:14px auto 0;min-height:46px;padding:0 22px;border-radius:999px;border:1px solid #DCE6F2;background:#fff;color:#2460A7;font:600 15px/1 Poppins,system-ui,sans-serif;cursor:pointer}
+.hf-more:hover{background:#F3F8FD}
+html body main section.faq-hub .fh-body{display:block}
+html body main section.faq-hub .fh-group{background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;padding:0!important;margin:0 0 30px!important}
+html body main section.faq-hub .fh-group h3{margin:0 0 12px!important;padding:0 2px!important;color:#0B2545}
+html body main section.faq-hub .fh-group .faq-list{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 0 0 1px #E1E9F3,0 16px 32px -26px rgba(15,58,99,.45);display:block!important;padding:0!important}
+html body main section.faq-hub .fh-group details{margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:none!important;border-top:1px solid #EAF0F7!important;scroll-margin-top:110px}
+html body main section.faq-hub .fh-group details:first-child{border-top:0!important}
+html body main section.faq-hub .fh-group summary{min-height:60px;padding:16px 18px!important;display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer}
+html body main section.faq-hub .fh-group summary>span:first-child{flex:1;min-width:0;font-size:17px!important;line-height:1.35!important}
+html body main section.faq-hub .fh-group summary .pm{width:36px;height:36px;flex:none}
+html body main section.faq-hub .fh-group details[open]{background:#F3F8FD!important}
+html body main section.faq-hub .fh-group details[open] summary>span:first-child{color:#2460A7}
+html body main section.faq-hub .fh-group .faq-a{padding:0 18px 20px!important}
+@media (max-width:1000px){
+ html body main section.faq-hub .fh-top{text-align:start;margin-bottom:22px}
+ html body main section.faq-hub .fh-top .fh-intro-box h2::after{margin-left:0!important;margin-right:0!important}
+ .hf-search{margin-top:16px;padding-left:16px}
+ .hf-count{padding:10px 13px;font-size:13px}
+ .hf-chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin:14px -16px 0;padding:2px 16px 8px;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent)}
+ .hf-chips::-webkit-scrollbar{display:none}
+ .hf-chip{flex:0 0 auto;scroll-snap-align:center;white-space:nowrap}
+ html body main section.faq-hub .fh-group summary{padding:15px 16px!important}
+ html body main section.faq-hub .fh-group summary>span:first-child{font-size:16px!important}
+ html body main section.faq-hub .fh-group .faq-a{padding:0 16px 18px!important}
+}
+@media (max-width:420px){html body .hf-search input{font-size:16px}.hf-search{gap:8px}}
+/* Arizona: the intro box was a dark panel; on the light layout its links need the site link colour */
+html body main section.faq-hub .fh-top .fh-intro-box a{color:#2460A7!important;font-weight:600;text-decoration:underline!important;text-decoration-thickness:1px;text-underline-offset:3px}
+html body main section.faq-hub .fh-top .fh-intro-box a:hover{color:#0B2545!important}
