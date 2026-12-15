@@ -18,3 +18,4 @@ html body .mnav-lang a[aria-current] .lg-n{border-bottom:2px solid #fff;padding-
 @media (max-width:640px){html body .utility .util-h{display:none}html body .utility .lang-sw>svg{display:none}html body .utility .lang-sw ul{gap:10px}html body .utility .lang-sw a{font-size:0!important;gap:5px}html body .utility .lang-sw a::after{content:attr(hreflang);text-transform:uppercase;font-size:13px;font-weight:700}html body .utility .util-l{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
 html[lang=es] .vx-media .ivid-frame::after{content:"Ver video"}
 @media (max-width:640px){html[lang=es] body .utility .util-l,html[lang=es] body .utility .util-l span{white-space:normal;line-height:1.25}}
+@media (max-width:999px){html[lang=es] .ftr-v2 .ftr-in{grid-template-columns:minmax(0,1fr)!important}html[lang=es] .ftr-v2 .ftr-in>div{min-width:0}html[lang=es] .ftr-v2 .ftr-list a{white-space:normal}}
