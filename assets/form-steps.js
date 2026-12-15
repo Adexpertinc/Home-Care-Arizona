@@ -68,4 +68,4 @@ var HC_ES=document.documentElement.lang==="es";
   });
 })();
 
-(function(){document.querySelectorAll('input[name="redirect"]').forEach(function(i){i.value=location.origin+"/thank-you/";});})();
+(function(){document.querySelectorAll('input[name="redirect"]').forEach(function(i){var p="/thank-you/";try{p=new URL(i.value,location.origin).pathname}catch(e){}i.value=location.origin+p;});})();

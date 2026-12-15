@@ -17,3 +17,4 @@ html body .mnav-lang a::before{content:"";width:24px;height:16px;border-radius:3
 html body .mnav-lang a[aria-current] .lg-n{border-bottom:2px solid #fff;padding-bottom:2px}
 @media (max-width:640px){html body .utility .util-h{display:none}html body .utility .lang-sw>svg{display:none}html body .utility .lang-sw ul{gap:10px}html body .utility .lang-sw a{font-size:0!important;gap:5px}html body .utility .lang-sw a::after{content:attr(hreflang);text-transform:uppercase;font-size:13px;font-weight:700}html body .utility .util-l{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
 html[lang=es] .vx-media .ivid-frame::after{content:"Ver video"}
+@media (max-width:640px){html[lang=es] body .utility .util-l,html[lang=es] body .utility .util-l span{white-space:normal;line-height:1.25}}
