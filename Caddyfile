@@ -133,6 +133,9 @@
 	redir /blog/page/* /blog/ 301
 	redir /feed /blog/ 301
 	redir /feed/ /blog/ 301
+	# Old WordPress date archives (/YYYY/MM/DD, with or without slash) go to the blog (Dec 14 404 report).
+	@datearch path_regexp ^/20[0-9][0-9]/[0-9][0-9]/[0-9][0-9]/?$
+	redir @datearch /blog/ 301
 	redir /2026/02/27 /blog/ 301
 	redir /2026/02/27/ /blog/ 301
 	redir /comments/feed /blog/ 301
