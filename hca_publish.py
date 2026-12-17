@@ -44,7 +44,7 @@ def wr(p, s):
     os.replace(tmp, p)
 
 # ---- login with the repo-only key (own clone, outside Sam's folders) ----
-if os.path.isfile(_TOKEN):
+if os.path.isfile(_TOKEN) and "run-due" not in sys.argv[1:2]:
     _ap = os.path.expanduser("~/.hca_askpass.sh")
     if not os.path.exists(_ap):
         open(_ap, "w").write('#!/bin/sh\ncase "$1" in *Username*) echo x-access-token;; *) tr -d " \\r\\n" < "%s";; esac\n' % _TOKEN)
